@@ -16,21 +16,21 @@ interface ButtonProps {
 }
 
 const baseStyles =
-  'font-semibold rounded-full transition-all duration-300 inline-flex items-center justify-center gap-2 hover:shadow-lg';
+  'inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-all duration-300 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#45e1b9] focus-visible:ring-offset-2 focus-visible:ring-offset-[#17154A] active:scale-[0.98]';
 
 const variants = {
   primary:
-    'bg-[#00D99A] text-[#17154A] hover:bg-[#00c788] hover:scale-105',
+    'bg-[#45e1b9] text-[#0f1d35] shadow-[0_12px_30px_rgba(69,225,185,0.25)] hover:-translate-y-0.5 hover:shadow-[0_16px_32px_rgba(69,225,185,0.35)]',
   secondary:
-    'border-2 border-[#00D99A] text-[#00D99A] bg-transparent hover:bg-[#00D99A] hover:text-[#17154A]',
+    'border border-[#45e1b9] bg-transparent text-[#45e1b9] hover:-translate-y-0.5 hover:bg-[#45e1b9] hover:text-[#0f1d35]',
   ghost:
-    'text-[#00D99A] hover:text-white bg-transparent hover:bg-[#00D99A] hover:bg-opacity-10',
+    'text-[#45e1b9] bg-transparent hover:text-white hover:bg-[#45e1b9]/10',
 };
 
 const sizes = {
   sm: 'px-4 py-2 text-sm',
   md: 'px-6 py-3 text-base',
-  lg: 'px-8 py-4 text-lg',
+  lg: 'px-8 py-3.5 text-base md:text-lg',
 };
 
 export default function Button({
@@ -48,7 +48,7 @@ export default function Button({
   const content = (
     <>
       {children}
-      {showArrow && <ArrowRight className="w-4 h-4" />}
+      {showArrow && <ArrowRight className="h-4 w-4" />}
     </>
   );
 
@@ -56,13 +56,10 @@ export default function Button({
     return (
       <motion.a
         href={href}
-        whileHover={{ scale: 1.05 }}
-        whileTap={{ scale: 0.95 }}
+        whileHover={{ scale: 1.03 }}
+        whileTap={{ scale: 0.97 }}
         className={buttonClasses}
-        style={{
-          textDecoration: 'none',
-          color: 'inherit',
-        }}
+        style={{ textDecoration: 'none', color: 'inherit' }}
       >
         {content}
       </motion.a>
@@ -73,13 +70,10 @@ export default function Button({
     <motion.button
       type={type}
       onClick={onClick}
-      whileHover={{ scale: 1.05 }}
-      whileTap={{ scale: 0.95 }}
+      whileHover={{ scale: 1.03 }}
+      whileTap={{ scale: 0.97 }}
       className={buttonClasses}
-      style={{
-        textDecoration: 'none',
-        border: 'none',
-      }}
+      style={{ textDecoration: 'none', border: 'none' }}
     >
       {content}
     </motion.button>

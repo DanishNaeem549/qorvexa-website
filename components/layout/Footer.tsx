@@ -1,8 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
-import { Heart, Star, Share2, Mail } from 'lucide-react';
+import { Mail, Share2, Globe, Heart } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 export default function Footer() {
@@ -24,62 +23,58 @@ export default function Footer() {
   ];
 
   const socialLinks = [
-    { icon: Heart, href: '#' },
-    { icon: Star, href: '#' },
-    { icon: Share2, href: '#' },
     { icon: Mail, href: '#' },
+    { icon: Share2, href: '#' },
+    { icon: Globe, href: '#' },
+    { icon: Heart, href: '#' },
   ];
 
   return (
-    <footer className="bg-primary-navy text-white py-16 px-4">
-      <div className="max-w-7xl mx-auto">
-        {/* Main Footer Content */}
-        <div className="grid grid-cols-1 md:grid-cols-5 gap-8 mb-12">
-          {/* Company Info */}
+    <footer className="px-4 py-16 md:py-20" style={{ backgroundColor: '#101827' }}>
+      <div className="mx-auto max-w-[1280px]">
+        <div className="mb-12 grid grid-cols-1 gap-10 md:grid-cols-5">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
             className="md:col-span-2"
           >
-            <h3 className="text-2xl font-bold mb-3">Qorvexa Technologies</h3>
-            <p className="text-gray-400 text-sm leading-relaxed">
+            <h3 className="mb-4 text-[clamp(1.5rem,2vw,2.1rem)] font-bold text-white">Qorvexa Technologies</h3>
+            <p className="max-w-[420px] text-[0.95rem] leading-relaxed text-white/70">
               Building modern digital products, intelligent software and scalable technology solutions.
             </p>
-            {/* Social Icons */}
-            <div className="flex gap-4 mt-6">
+
+            <div className="mt-6 flex gap-3">
               {socialLinks.map((social, index) => {
                 const Icon = social.icon;
                 return (
                   <motion.a
                     key={index}
                     href={social.href}
-                    whileHover={{ scale: 1.2, color: '#00D99A' }}
-                    className="text-gray-400 hover:text-accent transition-colors"
+                    whileHover={{ scale: 1.12, y: -2 }}
+                    whileTap={{ scale: 0.96 }}
+                    className="flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white/70 transition-colors hover:border-[#45e1b9]/60 hover:text-[#45e1b9]"
+                    aria-label="Social link"
                   >
-                    <Icon className="w-5 h-5" />
+                    <Icon className="h-4 w-4" />
                   </motion.a>
                 );
               })}
             </div>
           </motion.div>
 
-          {/* Footer Links */}
           {footerSections.map((section, index) => (
             <motion.div
               key={index}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
+              transition={{ duration: 0.5, delay: index * 0.08 }}
             >
-              <h4 className="font-semibold mb-4 text-accent">{section.title}</h4>
-              <ul className="space-y-2">
+              <h4 className="mb-4 text-base font-semibold text-[#45e1b9]">{section.title}</h4>
+              <ul className="space-y-2.5">
                 {section.links.map((link) => (
                   <li key={link}>
-                    <a
-                      href="#"
-                      className="text-gray-400 hover:text-accent transition-colors text-sm"
-                    >
+                    <a href="#" className="text-sm text-white/70 transition-colors hover:text-[#45e1b9]">
                       {link}
                     </a>
                   </li>
@@ -88,49 +83,38 @@ export default function Footer() {
             </motion.div>
           ))}
 
-          {/* Contact Info */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.3 }}
+            transition={{ duration: 0.5, delay: 0.24 }}
           >
-            <h4 className="font-semibold mb-4 text-accent">Contact</h4>
-            <ul className="space-y-2">
+            <h4 className="mb-4 text-base font-semibold text-[#45e1b9]">Contact</h4>
+            <ul className="space-y-2.5">
               <li>
-                <a
-                  href="mailto:hello@qorvexa.com"
-                  className="text-gray-400 hover:text-accent transition-colors text-sm break-all"
-                >
-                  hello@qorvexa.com
+                <a href="mailto:hello@qorvexa.com" className="break-all text-sm text-white/70 transition-colors hover:text-[#45e1b9]">
+                  contact@qorvexatechnologies.tech
                 </a>
               </li>
               <li>
-                <a
-                  href="tel:+1234567890"
-                  className="text-gray-400 hover:text-accent transition-colors text-sm"
-                >
-                  +1 (234) 567-890
+                <a href="tel:+1234567890" className="text-sm text-white/70 transition-colors hover:text-[#45e1b9]">
+                  +92 305 7950323
                 </a>
               </li>
-              <li className="text-gray-400 text-sm">
-                Tech Hub, Innovation City
-              </li>
+              <li className="text-sm text-white/70">Tech Hub, Innovation City</li>
             </ul>
           </motion.div>
         </div>
 
-        {/* Divider */}
-        <div className="border-t border-gray-700 pt-8">
-          {/* Bottom Footer */}
-          <div className="flex flex-col md:flex-row justify-between items-center">
-            <p className="text-gray-400 text-sm mb-4 md:mb-0">
+        <div className="border-t border-white/10 pt-8">
+          <div className="flex flex-col items-center justify-between gap-4 text-center md:flex-row md:text-left">
+            <p className="text-sm text-white/70">
               © {currentYear} Qorvexa Technologies. All Rights Reserved.
             </p>
-            <div className="flex gap-8">
-              <a href="#" className="text-gray-400 hover:text-accent transition-colors text-sm">
+            <div className="flex flex-wrap items-center justify-center gap-6 md:justify-end">
+              <a href="#" className="text-sm text-white/70 transition-colors hover:text-[#45e1b9]">
                 Privacy Policy
               </a>
-              <a href="#" className="text-gray-400 hover:text-accent transition-colors text-sm">
+              <a href="#" className="text-sm text-white/70 transition-colors hover:text-[#45e1b9]">
                 Terms of Service
               </a>
             </div>

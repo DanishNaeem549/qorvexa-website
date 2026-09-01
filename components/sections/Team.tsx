@@ -2,119 +2,110 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import SectionHeading from '@/components/ui/SectionHeading';
-import { Heart, Star, Share2 } from 'lucide-react';
+import { Globe, MessageCircle, Mail, Star } from 'lucide-react';
 
 const team = [
   {
-    name: 'Muhammad Danish',
-    position: 'Founder & Technology Lead',
-    image: '👨‍💼',
+    name: 'Danish Naeem',
+    position: 'Founder & Full-Stack Developer',
+    image:
+      'Founder.jfif',
   },
   {
-    name: 'Ahmed Khan',
-    position: 'Full Stack Developer',
-    image: '👨‍💻',
+    name: 'Michael Wilson',
+    position: 'Manager',
+    image:
+      'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=80',
   },
   {
-    name: 'Hassan Ali',
-    position: 'UI/UX Designer',
-    image: '👨‍🎨',
+    name: 'Lawrence Mackie',
+    position: 'Marketer',
+    image:
+      'https://images.unsplash.com/photo-1504593811423-6dd665756598?auto=format&fit=crop&w=900&q=80',
   },
   {
-    name: 'Usman Raza',
-    position: 'AI & Software Engineer',
-    image: '🧑‍🔬',
+    name: 'James Duffy',
+    position: 'Developer',
+    image:
+      'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80',
   },
 ];
 
 const socialIcons = [
-  { icon: Heart, href: '#' },
+  { icon: Globe, href: '#' },
+  { icon: MessageCircle, href: '#' },
+  { icon: Mail, href: '#' },
   { icon: Star, href: '#' },
-  { icon: Share2, href: '#' },
 ];
 
 export default function Team() {
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.1,
-      },
-    },
-  };
-
-  const itemVariants = {
-    hidden: { opacity: 0, y: 30 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: { duration: 0.5 },
-    },
-  };
-
   return (
-    <section className="py-20 md:py-32 px-4 bg-white" id="team">
-      <div className="max-w-7xl mx-auto">
-        <SectionHeading
-          label="OUR EXPERTS"
-          title="Our Team"
-          description="Meet the talented professionals who make Qorvexa Technologies a leader in digital innovation."
-        />
+    <section className="px-4 py-20 md:py-24" id="team" style={{ backgroundColor: '#0f1d35' }}>
+      <div className="mx-auto max-w-[1180px]">
+        <div className="text-center">
+          <h2 className="text-[2.8rem] font-black tracking-[-0.05em] text-white md:text-[3.5rem]">
+            Our <span className="text-[#45e1b9]">Team</span>
+          </h2>
+
+          <p className="mx-auto mt-5 max-w-[560px] text-[16px] leading-7 text-white/70">
+            A passionate team of developers, designers, AI specialists, and digital strategists working together to build the next generation of digital products.</p>
+
+          <div className="mx-auto mt-5 h-[3px] w-[80px] bg-[#45e1b9]" />
+        </div>
 
         <motion.div
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: '-100px' }}
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className="mt-14 grid gap-8 md:grid-cols-2 xl:grid-cols-4"
         >
           {team.map((member) => (
             <motion.div
               key={member.name}
-              variants={itemVariants}
-              className="group"
+              whileHover={{ y: -8 }}
+              transition={{ duration: 0.3, ease: 'easeOut' }}
+              className="group overflow-hidden rounded-[14px] shadow-[0_10px_30px_rgba(0,0,0,0.18)]"
             >
-              <div className="relative rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover transition-shadow duration-300">
-                {/* Image Section */}
+              <div className="relative h-[360px] overflow-hidden">
                 <motion.div
-                  whileHover={{ scale: 1.05 }}
-                  transition={{ duration: 0.3 }}
-                  className="w-full h-64 bg-gradient-to-br from-primary-navy to-primary-dark flex items-center justify-center text-7xl"
-                >
-                  {member.image}
-                </motion.div>
+                  whileHover={{ scale: 1.08 }}
+                  transition={{ duration: 0.4, ease: 'easeOut' }}
+                  className="absolute inset-0 bg-cover bg-center"
+                  style={{
+                    backgroundImage: `url('${member.image}')`,
+                  }}
+                />
 
-                {/* Info Overlay */}
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0f1d35] via-[#0f1d35]/20 to-transparent" />
+
                 <motion.div
-                  initial={{ y: 20, opacity: 0 }}
-                  whileHover={{ y: 0, opacity: 1 }}
-                  transition={{ duration: 0.3 }}
-                  className="absolute inset-0 bg-gradient-to-t from-primary-navy via-primary-dark to-transparent flex flex-col justify-end p-6 text-white"
+                  initial={{ opacity: 0, y: 20 }}
+                  whileHover={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.35, ease: 'easeOut' }}
+                  className="absolute inset-x-0 bottom-0 flex flex-col items-center px-6 pb-6 text-center text-white"
                 >
-                  <h3 className="text-xl font-bold mb-1">{member.name}</h3>
-                  <p className="text-accent text-sm font-semibold mb-4">
-                    {member.position}
-                  </p>
-
-                  {/* Social Links */}
-                  <div className="flex gap-3">
-                    {socialIcons.map((social, index) => {
-                      const Icon = social.icon;
-                      return (
-                        <motion.a
-                          key={index}
-                          href={social.href}
-                          whileHover={{ scale: 1.2, y: -2 }}
-                          className="text-white hover:text-accent transition-colors"
-                        >
-                          <Icon className="w-5 h-5" />
-                        </motion.a>
-                      );
-                    })}
+                  <div className="mb-2 flex gap-3">
+                    {socialIcons.map(({ icon: Icon }, idx) => (
+                      <motion.div
+                        key={idx}
+                        initial={{ opacity: 0, y: 10 }}
+                        whileHover={{ scale: 1.08 }}
+                        transition={{ duration: 0.25, delay: idx * 0.05 }}
+                        className="flex h-10 w-10 items-center justify-center rounded-full border border-[#45e1b9] bg-[#0f1d35]/80 shadow-lg backdrop-blur-sm"
+                      >
+                        <Icon className="h-4 w-4 text-[#45e1b9]" />
+                      </motion.div>
+                    ))}
                   </div>
                 </motion.div>
+              </div>
+
+              <div className="flex items-center justify-center bg-[#1d2a4b] px-6 py-5 text-center">
+                <div>
+                  <div className="text-[2rem] font-bold tracking-[-0.05em] text-white">{member.name}</div>
+                  <div className="mt-1 text-[14px] text-[#45e1b9]">{member.position}</div>
+                </div>
               </div>
             </motion.div>
           ))}

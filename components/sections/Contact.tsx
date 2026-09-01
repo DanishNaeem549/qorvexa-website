@@ -2,380 +2,255 @@
 
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import SectionHeading from '@/components/ui/SectionHeading';
-import Button from '@/components/ui/Button';
-import { Mail, Phone, MapPin } from 'lucide-react';
 
 interface FormState {
   name: string;
   email: string;
-  company: string;
-  projectType: string;
-  budget: string;
+  phone: string;
+  service: string;
   message: string;
 }
 
-interface FormErrors {
-  [key: string]: string;
+interface FormStatus {
+  type: 'idle' | 'loading' | 'success' | 'error';
+  message?: string;
 }
 
 export default function Contact() {
   const [formData, setFormData] = useState<FormState>({
     name: '',
     email: '',
-    company: '',
-    projectType: '',
-    budget: '',
+    phone: '',
+    service: '',
     message: '',
   });
 
-  const [errors, setErrors] = useState<FormErrors>({});
-  const [submitted, setSubmitted] = useState(false);
-
-  const validateForm = (): boolean => {
-    const newErrors: FormErrors = {};
-
-    if (!formData.name.trim()) {
-      newErrors.name = 'Name is required';
-    }
-
-    if (!formData.email.trim()) {
-      newErrors.email = 'Email is required';
-    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) {
-      newErrors.email = 'Please enter a valid email';
-    }
-
-    if (!formData.message.trim()) {
-      newErrors.message = 'Message is required';
-    }
-
-    setErrors(newErrors);
-    return Object.keys(newErrors).length === 0;
-  };
+  const [formStatus, setFormStatus] = useState<FormStatus>({ type: 'idle' });
 
   const handleChange = (
-    e: React.ChangeEvent<
-      HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
-    >
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
   ) => {
     const { name, value } = e.target;
     setFormData((prev) => ({
       ...prev,
       [name]: value,
     }));
-    if (errors[name]) {
-      setErrors((prev) => ({
-        ...prev,
-        [name]: '',
-      }));
-    }
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
 
-    if (!validateForm()) {
+    if (formStatus.type === 'loading') {
       return;
     }
 
-    // Simulate form submission
-    await new Promise((resolve) => setTimeout(resolve, 500));
-    setSubmitted(true);
-    setFormData({
-      name: '',
-      email: '',
-      company: '',
-      projectType: '',
-      budget: '',
-      message: '',
-    });
+    // Basic client-side validation
+    if (!formData.name.trim() || !formData.email.trim() || !formData.service.trim() || !formData.message.trim()) {
+      setFormStatus({
+        type: 'error',
+        message: 'Please fill in all required fields.',
+      });
+      return;
+    }
 
-    setTimeout(() => {
-      setSubmitted(false);
-    }, 3000);
+    // Email format validation
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(formData.email)) {
+      setFormStatus({
+        type: 'error',
+        message: 'Please enter a valid email address.',
+      });
+      return;
+    }
+
+    setFormStatus({ type: 'loading' });
+
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone || undefined,
+          service: formData.service,
+          message: formData.message,
+        }),
+      });
+
+      const data = await response.json();
+
+      if (response.ok && data.success) {
+        setFormStatus({
+          type: 'success',
+          message: 'Thank you! Your message has been sent successfully. We\'ll get back to you soon.',
+        });
+        setFormData({
+          name: '',
+          email: '',
+          phone: '',
+          service: '',
+          message: '',
+        });
+
+        // Clear success message after 5 seconds
+        setTimeout(() => {
+          setFormStatus({ type: 'idle' });
+        }, 5000);
+      } else {
+        setFormStatus({
+          type: 'error',
+          message: data.error || 'Failed to send message. Please try again.',
+        });
+      }
+    } catch (error) {
+      console.error('Form submission error:', error);
+      setFormStatus({
+        type: 'error',
+        message: 'An error occurred. Please try again later.',
+      });
+    }
   };
-
-  const containerVariants = {
-    hidden: { opacity: 0, y: 30 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: { duration: 0.6 },
-    },
-  };
-
-  const contactInfo = [
-    {
-      icon: Mail,
-      title: 'Email',
-      value: 'hello@qorvexa.com',
-      link: 'mailto:hello@qorvexa.com',
-    },
-    {
-      icon: Phone,
-      title: 'Phone',
-      value: '+1 (234) 567-890',
-      link: 'tel:+12345678900',
-    },
-    {
-      icon: MapPin,
-      title: 'Location',
-      value: 'Tech Hub, Innovation City',
-      link: '#',
-    },
-  ];
 
   return (
-    <section className="py-20 md:py-32 px-4 bg-white" id="contact">
-      <div className="max-w-5xl mx-auto">
-        <SectionHeading
-          label="GET IN TOUCH"
-          title="Contact Us"
-          description="Have a project in mind? Let's discuss how Qorvexa Technologies can help you achieve your goals."
-        />
+    <section className="px-4 py-20 md:py-24" id="contact" style={{ backgroundColor: '#0f1d35' }}>
+      <div className="mx-auto max-w-[900px]">
+        <div className="text-center">
+          <h2 className="text-[2.8rem] font-black tracking-[-0.05em] text-white md:text-[3.5rem]">
+            Contact <span className="text-[#45e1b9]">Us</span>
+          </h2>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mt-12">
-          {/* Contact Form */}
-          <motion.div
-            variants={containerVariants}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-          >
-            {submitted ? (
-              <motion.div
-                initial={{ opacity: 0, scale: 0.9 }}
-                animate={{ opacity: 1, scale: 1 }}
-                className="bg-green-50 border-2 border-green-500 rounded-2xl p-8 text-center"
-              >
-                <div className="text-5xl mb-4">✓</div>
-                <h3 className="text-2xl font-bold text-green-700 mb-2">
-                  Thank You!
-                </h3>
-                <p className="text-green-600">
-                  We'll get back to you soon with more information about your project.
-                </p>
-              </motion.div>
-            ) : (
-              <form onSubmit={handleSubmit} className="space-y-6">
-                {/* Name */}
-                <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.1 }}
-                  viewport={{ once: true }}
-                >
-                  <label className="block text-sm font-semibold text-text-dark mb-2">
-                    Name
-                  </label>
-                  <input
-                    type="text"
-                    name="name"
-                    value={formData.name}
-                    onChange={handleChange}
-                    className={`w-full px-4 py-3 rounded-lg border-2 transition-colors ${
-                      errors.name
-                        ? 'border-red-500'
-                        : 'border-accent border-opacity-30 focus:border-accent'
-                    } focus:outline-none`}
-                    placeholder="Your name"
-                  />
-                  {errors.name && (
-                    <p className="text-red-500 text-sm mt-1">{errors.name}</p>
-                  )}
-                </motion.div>
+          <p className="mx-auto mt-5 max-w-[560px] text-[16px] leading-7 text-white/70">
+            Have a project in mind? Let's discuss how Qorvexa Technologies can help bring your ideas to life. Reach out to us today!
+          </p>
 
-                {/* Email */}
-                <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.2 }}
-                  viewport={{ once: true }}
-                >
-                  <label className="block text-sm font-semibold text-text-dark mb-2">
-                    Email
-                  </label>
-                  <input
-                    type="email"
-                    name="email"
-                    value={formData.email}
-                    onChange={handleChange}
-                    className={`w-full px-4 py-3 rounded-lg border-2 transition-colors ${
-                      errors.email
-                        ? 'border-red-500'
-                        : 'border-accent border-opacity-30 focus:border-accent'
-                    } focus:outline-none`}
-                    placeholder="your@email.com"
-                  />
-                  {errors.email && (
-                    <p className="text-red-500 text-sm mt-1">{errors.email}</p>
-                  )}
-                </motion.div>
-
-                {/* Company */}
-                <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.3 }}
-                  viewport={{ once: true }}
-                >
-                  <label className="block text-sm font-semibold text-text-dark mb-2">
-                    Company
-                  </label>
-                  <input
-                    type="text"
-                    name="company"
-                    value={formData.company}
-                    onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-lg border-2 border-accent border-opacity-30 focus:border-accent focus:outline-none transition-colors"
-                    placeholder="Your company"
-                  />
-                </motion.div>
-
-                {/* Project Type */}
-                <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.4 }}
-                  viewport={{ once: true }}
-                >
-                  <label className="block text-sm font-semibold text-text-dark mb-2">
-                    Project Type
-                  </label>
-                  <select
-                    name="projectType"
-                    value={formData.projectType}
-                    onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-lg border-2 border-accent border-opacity-30 focus:border-accent focus:outline-none transition-colors"
-                  >
-                    <option value="">Select a project type</option>
-                    <option value="website">Website Development</option>
-                    <option value="webapp">Web Application</option>
-                    <option value="mobile">Mobile App</option>
-                    <option value="ai">AI Solution</option>
-                    <option value="ecommerce">E-commerce</option>
-                    <option value="other">Other</option>
-                  </select>
-                </motion.div>
-
-                {/* Budget */}
-                <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.5 }}
-                  viewport={{ once: true }}
-                >
-                  <label className="block text-sm font-semibold text-text-dark mb-2">
-                    Budget
-                  </label>
-                  <select
-                    name="budget"
-                    value={formData.budget}
-                    onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-lg border-2 border-accent border-opacity-30 focus:border-accent focus:outline-none transition-colors"
-                  >
-                    <option value="">Select a budget range</option>
-                    <option value="1k-5k">$1,000 - $5,000</option>
-                    <option value="5k-10k">$5,000 - $10,000</option>
-                    <option value="10k-25k">$10,000 - $25,000</option>
-                    <option value="25k-50k">$25,000 - $50,000</option>
-                    <option value="50k+">$50,000+</option>
-                  </select>
-                </motion.div>
-
-                {/* Message */}
-                <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.6 }}
-                  viewport={{ once: true }}
-                >
-                  <label className="block text-sm font-semibold text-text-dark mb-2">
-                    Message
-                  </label>
-                  <textarea
-                    name="message"
-                    value={formData.message}
-                    onChange={handleChange}
-                    rows={4}
-                    className={`w-full px-4 py-3 rounded-lg border-2 transition-colors resize-none ${
-                      errors.message
-                        ? 'border-red-500'
-                        : 'border-accent border-opacity-30 focus:border-accent'
-                    } focus:outline-none`}
-                    placeholder="Tell us about your project..."
-                  />
-                  {errors.message && (
-                    <p className="text-red-500 text-sm mt-1">
-                      {errors.message}
-                    </p>
-                  )}
-                </motion.div>
-
-                {/* Submit Button */}
-                <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.7 }}
-                  viewport={{ once: true }}
-                >
-                  <Button
-                    type="submit"
-                    variant="primary"
-                    size="lg"
-                    className="w-full"
-                  >
-                    Send Message
-                  </Button>
-                </motion.div>
-              </form>
-            )}
-          </motion.div>
-
-          {/* Contact Information */}
-          <motion.div
-            className="space-y-8"
-            variants={containerVariants}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-          >
-            <p className="text-text-secondary text-lg leading-relaxed">
-              Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.
-            </p>
-
-            <div className="space-y-6">
-              {contactInfo.map((item, index) => {
-                const Icon = item.icon;
-                return (
-                  <motion.a
-                    key={index}
-                    href={item.link}
-                    initial={{ opacity: 0, x: -20 }}
-                    whileInView={{ opacity: 1, x: 0 }}
-                    transition={{ delay: index * 0.1 }}
-                    viewport={{ once: true }}
-                    className="flex items-start gap-4 p-4 rounded-lg hover:bg-bg-pale transition-colors group"
-                  >
-                    <div className="shrink-0">
-                      <div className="flex items-center justify-center h-12 w-12 rounded-lg bg-accent bg-opacity-10 group-hover:bg-opacity-20 transition-colors">
-                        <Icon className="h-6 w-6 text-accent" />
-                      </div>
-                    </div>
-                    <div>
-                      <h4 className="font-semibold text-text-dark mb-1">
-                        {item.title}
-                      </h4>
-                      <p className="text-text-secondary group-hover:text-accent transition-colors">
-                        {item.value}
-                      </p>
-                    </div>
-                  </motion.a>
-                );
-              })}
-            </div>
-          </motion.div>
+          <div className="mx-auto mt-5 h-[3px] w-[80px] bg-[#45e1b9]" />
         </div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="mt-14"
+        >
+          {formStatus.type === 'success' ? (
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={{ opacity: 1, scale: 1 }}
+              className="rounded-[14px] border-2 border-[#45e1b9] bg-[#45e1b9]/10 p-8 text-center"
+            >
+              <h3 className="mb-2 text-[24px] font-bold text-[#45e1b9]">
+                Thank You!
+              </h3>
+              <p className="text-white/70">
+                {formStatus.message}
+              </p>
+            </motion.div>
+          ) : (
+            <form onSubmit={handleSubmit} className="space-y-6">
+              {/* Show error message if present */}
+              {formStatus.type === 'error' && (
+                <motion.div
+                  initial={{ opacity: 0, y: -10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  className="rounded-[6px] border-l-4 border-red-500 bg-red-500/10 p-4"
+                >
+                  <p className="text-sm text-red-200">
+                    {formStatus.message}
+                  </p>
+                </motion.div>
+              )}
+
+              {/* Name and Email Row */}
+              <div className="grid gap-6 md:grid-cols-2">
+                <input
+                  type="text"
+                  name="name"
+                  value={formData.name}
+                  onChange={handleChange}
+                  placeholder="Name:"
+                  className="rounded-[6px] border-0 bg-white px-6 py-4 text-[14px] placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#45e1b9]"
+                  required
+                />
+                <input
+                  type="email"
+                  name="email"
+                  value={formData.email}
+                  onChange={handleChange}
+                  placeholder="Email :"
+                  className="rounded-[6px] border-0 bg-white px-6 py-4 text-[14px] placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#45e1b9]"
+                  required
+                />
+              </div>
+
+              {/* Phone and Service Row */}
+              <div className="grid gap-6 md:grid-cols-2">
+                <input
+                  type="tel"
+                  name="phone"
+                  value={formData.phone}
+                  onChange={handleChange}
+                  placeholder="Phone (optional):"
+                  className="rounded-[6px] border-0 bg-white px-6 py-4 text-[14px] placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#45e1b9]"
+                />
+                <select
+                  name="service"
+                  value={formData.service}
+                  onChange={handleChange}
+                  className="rounded-[6px] border-0 bg-white px-6 py-4 text-[14px] text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#45e1b9]"
+                  required
+                >
+                  <option value="">Select Service Type:</option>
+                  <option value="Web Development">Web Development</option>
+                  <option value="Mobile App">Mobile App</option>
+                  <option value="UI/UX Design">UI/UX Design</option>
+                  <option value="AI & Automation">AI & Automation</option>
+                  <option value="Digital Marketing">Digital Marketing</option>
+                  <option value="Consulting">Consulting</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              {/* Message */}
+              <textarea
+                name="message"
+                value={formData.message}
+                onChange={handleChange}
+                placeholder="Message here :"
+                rows={6}
+                className="w-full rounded-[6px] border-0 bg-white px-6 py-4 text-[14px] placeholder-gray-400 resize-none focus:outline-none focus:ring-2 focus:ring-[#45e1b9]"
+                required
+              />
+
+              {/* Submit Button */}
+              <div className="flex justify-center pt-4">
+                <button
+                  type="submit"
+                  disabled={formStatus.type === 'loading'}
+                  className="relative rounded-full bg-[#45e1b9] px-8 py-3 font-bold text-[#0f1d35] transition-all hover:opacity-90 disabled:opacity-50 disabled:cursor-not-allowed"
+                >
+                  {formStatus.type === 'loading' ? (
+                    <>
+                      <span className="opacity-0">Submit Now</span>
+                      <motion.span
+                        animate={{ rotate: 360 }}
+                        transition={{ duration: 1, repeat: Infinity, ease: 'linear' }}
+                        className="absolute inset-0 flex items-center justify-center"
+                      >
+                        ⏳
+                      </motion.span>
+                    </>
+                  ) : (
+                    'Submit Now'
+                  )}
+                </button>
+              </div>
+            </form>
+          )}
+        </motion.div>
       </div>
     </section>
   );
