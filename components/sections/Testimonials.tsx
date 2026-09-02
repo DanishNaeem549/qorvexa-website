@@ -27,11 +27,11 @@ export default function Testimonials() {
           backgroundColor: '#1a1a4d',
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-r from-[#1a1a4d]/95 via-[#1a1a4d]/80 to-[#1a1a4d]/60" />
+        <div className="absolute inset-0 bg-linear-to-r from-[#1a1a4d]/95 via-[#1a1a4d]/80 to-[#1a1a4d]/60" />
       </div>
 
       {/* Content */}
-      <div className="relative z-10 mx-auto max-w-[1000px]">
+      <div className="relative z-10 mx-auto max-w-250">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}

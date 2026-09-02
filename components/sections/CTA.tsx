@@ -8,7 +8,7 @@ export default function CTA() {
   return (
     <section className="relative py-20 md:py-32 px-4 overflow-hidden">
       {/* Background */}
-      <div className="absolute inset-0 bg-gradient-to-r from-primary-navy via-primary-dark to-primary-navy" />
+      <div className="absolute inset-0 bg-linear-to-r from-primary-navy via-primary-dark to-primary-navy" />
 
       {/* Animated Background Elements */}
       <motion.div

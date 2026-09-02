@@ -77,7 +77,7 @@ export default function Process() {
         >
           <div className="relative">
             {/* Timeline line */}
-            <div className="absolute top-1/2 left-0 right-0 h-1 bg-gradient-to-r from-accent via-accent to-accent transform -translate-y-1/2" />
+            <div className="absolute top-1/2 left-0 right-0 h-1 bg-linear-to-r from-accent via-accent to-accent transform -translate-y-1/2" />
 
             {/* Steps */}
             <div className="grid grid-cols-5 gap-8">
