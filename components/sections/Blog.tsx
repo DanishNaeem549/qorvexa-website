@@ -7,30 +7,30 @@ import { ArrowRight, Calendar, User } from 'lucide-react';
 const blogPosts = [
   {
     id: 1,
-    title: 'We Have Creative Team',
+    title: 'Why Your Business Needs More Than Just a Website',
     date: 'August 30, 2024',
-    author: 'Admin',
-    excerpt: 'Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry\'s standard.',
-    image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80',
-    authorImage: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80',
+    author: 'Founder',
+    excerpt: 'A great website isn\'t just an online brochure — it\'s your digital first impression. Customers often judge a business within seconds of visiting its website. A modern, fast, mobile-friendly, and conversion-focused website can build credibility and turn visitors into potential customers.',
+    image: 'https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80',
+    authorImage: '/images/Founder.jfif',
   },
   {
     id: 2,
-    title: 'We Have Creative Team',
-    date: 'August 30, 2024',
-    author: 'Admin',
-    excerpt: 'Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry\'s standard.',
-    image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80',
-    authorImage: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80',
+    title: 'How Digital Marketing Can Help Your Business Grow',
+    date: 'jan 3, 2025',
+    author: 'Founder',
+    excerpt: 'Being online is not enough. Your customers need to find you. From SEO and social media to targeted advertising and content strategy, digital marketing gives businesses the ability to reach the right audience at the right time and generate qualified leads.',
+    image: 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80',
+    authorImage: '/images/Founder.jfif',
   },
   {
     id: 3,
-    title: 'We Have Creative Team',
-    date: 'August 30, 2024',
-    author: 'Admin',
-    excerpt: 'Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry\'s standard.',
-    image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80',
-    authorImage: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80',
+    title: 'The Future of Business: AI-Powered Digital Solutions',
+    date: 'March 3, 2026',
+    author: 'Founder',
+    excerpt: 'AI is changing how businesses work, compete, and grow. From intelligent chatbots and automated workflows to personalized customer experiences and data-driven decision-making, AI is becoming an essential part of modern business operations.',
+    image: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80',
+    authorImage: '/images/Founder.jfif',
   },
 ];
 
@@ -44,8 +44,7 @@ export default function Blog() {
           </h2>
 
           <p className="mx-auto mt-5 max-w-[560px] text-[16px] leading-7 text-white/70">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam ultrices sapien vel quam luctus pulvinar.
-          </p>
+           Insights, Ideas & Innovation for a Digital Future</p>
 
           <div className="mx-auto mt-5 h-[3px] w-[80px] bg-[#45e1b9]" />
         </div>

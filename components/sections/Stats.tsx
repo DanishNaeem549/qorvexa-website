@@ -3,8 +3,8 @@
 import React from 'react';
 
 const stats = [
-  { value: '350+', label: 'Expert Employees' },
-  { value: '462K', label: 'Our Happy Client' },
+  { value: '10+', label: 'Expert Employees' },
+  { value: '46', label: 'Our Happy Client' },
   { value: '100%', label: 'Client-Focused' },
   { value: '24/7', label: 'Digital Solutions' },
 ];

@@ -9,19 +9,19 @@ const team = [
     name: 'Danish Naeem',
     position: 'Founder & Full-Stack Developer',
     image:
-      'Founder.jfif',
+      '/images/Founder.jfif',
   },
   {
-    name: 'Michael Wilson',
-    position: 'Manager',
+    name: 'Ali Jaan',
+    position: 'Co-Founder & AI Specialist',
     image:
-      'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=80',
+      '',
   },
   {
-    name: 'Lawrence Mackie',
+    name: 'Umer',
     position: 'Marketer',
     image:
-      'https://images.unsplash.com/photo-1504593811423-6dd665756598?auto=format&fit=crop&w=900&q=80',
+      '',
   },
   {
     name: 'James Duffy',

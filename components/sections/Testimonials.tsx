@@ -6,10 +6,10 @@ import { motion } from 'framer-motion';
 const testimonials = [
   {
     quote:
-      'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiut labore et dolora magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptat',
-    author: 'Miss Elina Pool',
+      'At Qorvexa Technologies, my vision is to build a technology company that combines creativity, innovation, and intelligent technology to help businesses turn their ideas into meaningful digital experiences.',
+    author: "Danish Naeem",
     image:
-      'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80',
+      '/images/Founder.jfif',
   },
 ];
 

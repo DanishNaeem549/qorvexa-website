@@ -9,51 +9,51 @@ const categories = ['All', 'Expert', 'Consulting', 'Research', 'Video'];
 const projects = [
   {
     id: 1,
-    title: 'Project Title',
+    title: 'Compliance Management Platform',
     category: 'All',
     image:
-      'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=80',
-    link: 'https://example.com/project-1',
+      '/images/1.png',
+    link: 'https://haviqo.com/',
   },
   {
     id: 2,
-    title: 'Project Title',
+    title: 'Hospitality Technology Platform',
     category: 'All',
     image:
-      'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80',
-    link: 'https://example.com/project-2',
+      '/images/2.png',
+    link: 'https://microthinks.com/',
   },
   {
     id: 3,
-    title: 'Project Title',
+    title: 'Recruitment Platform',
     category: 'All',
     image:
-      'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=80',
-    link: 'https://example.com/project-3',
+      '/images/4.png',
+    link: 'https://talentlee.co/',
   },
   {
     id: 4,
-    title: 'Project Title',
+    title: 'Painting Company Website',
     category: 'All',
     image:
-      'https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80',
-    link: 'https://example.com/project-4',
+      '/images/3.png',
+    link: 'https://premium-paint-pitch.lovable.app/',
   },
   {
     id: 5,
-    title: 'Project Title',
+    title: 'Modern Café & Restaurant Experience',
     category: 'All',
     image:
-      'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80',
-    link: 'https://example.com/project-5',
+      '/images/5.png',
+    link: 'https://opulent-dining-story.lovable.app/',
   },
   {
     id: 6,
-    title: 'Project Title',
+    title: 'Gym & Fitness Website',
     category: 'All',
     image:
-      'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80',
-    link: 'https://example.com/project-6',
+      '/images/6.png',
+    link: 'https://fitnee.fit/',
   },
 ];
 
@@ -211,8 +211,8 @@ export default function Portfolio() {
                 </h2>
 
                 <p className="mb-6 text-[16px] leading-7 text-white/70">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam ultrices sapien vel quam luctus pulvinar. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                </p>
+                  A modern, professionally designed digital solution focused on delivering an exceptional user experience, strong visual identity, seamless functionality, and business-driven results. The project combines clean UI/UX, responsive design, modern technology, and conversion-focused features to create a powerful digital presence tailored to its audience and business goals.
+ </p>
 
                 {/* Action Buttons */}
                 <div className="flex gap-4">

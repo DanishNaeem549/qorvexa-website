@@ -7,43 +7,40 @@ import { ChevronRight } from 'lucide-react';
 const pricingPlans = [
   {
     name: 'STANDARD',
-    price: '$10',
-    period: 'YEAR',
-    description: 'Lorem ipsum dolor',
+    price: '$299',
+    description: 'Growing businesses',
     features: [
-      '50GB Disk Space',
-      '50 Email Accounts',
-      '50GB Monthly Bandwidth',
-      '50 Domains',
-      'Unlimited Subdomains',
+      'Professional Website',
+      'Responsive Design',
+      'Custom UI/UX',
+      'Basic SEO',
+      'Contact/Lead Form',
     ],
     highlighted: false,
   },
   {
     name: 'BUSINESS',
-    price: '$20',
-    period: 'YEAR',
-    description: 'Lorem ipsum dolor',
+    price: '$499',
+    description: 'Businesses serious about growth',
     features: [
-      '50GB Disk Space',
-      '50 Email Accounts',
-      '50GB Monthly Bandwidth',
-      '50 Domains',
-      'Unlimited Subdomains',
+      'Professional Website',
+      'Responsive Design',
+      'Custom UI/UX',
+      'Page SEO',
+      'Marketing Strategy',
     ],
     highlighted: true,
   },
   {
     name: 'PREMIUM',
-    price: '$30',
-    period: 'YEAR',
-    description: 'Lorem ipsum dolor',
+    price: '$799',
+    description: 'New businesses',
     features: [
-      '50GB Disk Space',
-      '50 Email Accounts',
-      '50GB Monthly Bandwidth',
-      '50 Domains',
-      'Unlimited Subdomains',
+      'Professional Website',
+      'Marketing Strategy',
+      'Custom UI/UX',
+      'Advanced SEO',
+      'Lead Generation Setup',
     ],
     highlighted: false,
   },
@@ -59,8 +56,7 @@ export default function Pricing() {
           </h2>
 
           <p className="mx-auto mt-5 max-w-[560px] text-[16px] leading-7 text-white/70">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam ultrices sapien vel quam luctus pulvinar.
-          </p>
+            Choose the right solution to build your brand, reach more customers, and turn your online presence into real business growth.</p>
 
           <div className="mx-auto mt-5 h-[3px] w-[80px] bg-[#45e1b9]" />
         </div>
@@ -125,7 +121,7 @@ export default function Pricing() {
               {/* Button */}
               <div className="bg-[#1a2a45] px-8 py-6 text-center">
                 <button className="rounded-full bg-[#45e1b9] px-8 py-3 font-bold text-[#0f1d35] transition-all hover:opacity-90">
-                  Sign Up
+                  Contact Us
                 </button>
               </div>
             </motion.div>
