@@ -63,16 +63,16 @@ export default function Portfolio() {
 
   return (
     <section className="px-4 py-20 md:py-24" id="portfolio" style={{ backgroundColor: '#0e1d35' }}>
-      <div className="mx-auto max-w-[1180px]">
+      <div className="mx-auto max-w-295">
         <div className="text-center">
-          <h2 className="text-[2.8rem] font-black tracking-[-0.05em] text-white md:text-[3.5rem]">
+          <h2 className="text-[2.8rem] font-black tracking-tighter text-white md:text-[3.5rem]">
             Our <span className="text-[#45e1b9]">Portfolio</span>
           </h2>
 
-          <p className="mx-auto mt-5 max-w-[560px] text-[16px] leading-7 text-white/70">
+          <p className="mx-auto mt-5 max-w-140 text-[16px] leading-7 text-white/70">
            Explore selected projects developed by the Qorvexa Technologies team across AI, web applications, business software, and digital platforms. </p>
 
-          <div className="mx-auto mt-5 h-[3px] w-[80px] bg-[#45e1b9]" />
+          <div className="mx-auto mt-5 h-0.75 w-20 bg-[#45e1b9]" />
         </div>
 
         <div className="mt-12 flex flex-wrap items-center justify-center gap-4">
@@ -110,7 +110,7 @@ export default function Portfolio() {
               whileHover={{ scale: 1.05 }}
               transition={{ duration: 0.3 }}
               onClick={() => setSelectedProject(project)}
-              className="group relative h-[220px] cursor-pointer overflow-hidden rounded-[10px] bg-[#e7e7e7] shadow-[0_20px_30px_rgba(0,0,0,0.15)]"
+              className="group relative h-55 cursor-pointer overflow-hidden rounded-[10px] bg-[#e7e7e7] shadow-[0_20px_30px_rgba(0,0,0,0.15)]"
             >
               <div
                 className="h-full w-full bg-cover bg-center"
@@ -122,7 +122,7 @@ export default function Portfolio() {
               />
               
               {/* Overlay on hover */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#000000]/80 via-[#000000]/40 to-[#000000]/20 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+              <div className="absolute inset-0 bg-linear-to-t from-[#000000]/80 via-[#000000]/40 to-[#000000]/20 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
               
               {/* Project info */}
               <motion.div
@@ -196,7 +196,7 @@ export default function Portfolio() {
               </motion.button>
 
               {/* Image */}
-              <div className="relative h-[300px] overflow-hidden bg-gray-800">
+              <div className="relative h-75 overflow-hidden bg-gray-800">
                 <img
                   src={selectedProject.image}
                   alt={selectedProject.title}

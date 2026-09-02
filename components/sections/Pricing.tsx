@@ -49,16 +49,16 @@ const pricingPlans = [
 export default function Pricing() {
   return (
     <section className="px-4 py-20 md:py-24" id="pricing" style={{ backgroundColor: '#0f1d35' }}>
-      <div className="mx-auto max-w-[1180px]">
+      <div className="mx-auto max-w-295">
         <div className="text-center">
-          <h2 className="text-[2.8rem] font-black tracking-[-0.05em] text-white md:text-[3.5rem]">
+          <h2 className="text-[2.8rem] font-black tracking-tighter text-white md:text-[3.5rem]">
             Our <span className="text-[#45e1b9]">Pricing</span>
           </h2>
 
-          <p className="mx-auto mt-5 max-w-[560px] text-[16px] leading-7 text-white/70">
+          <p className="mx-auto mt-5 max-w-140 text-[16px] leading-7 text-white/70">
             Choose the right solution to build your brand, reach more customers, and turn your online presence into real business growth.</p>
 
-          <div className="mx-auto mt-5 h-[3px] w-[80px] bg-[#45e1b9]" />
+          <div className="mx-auto mt-5 h-0.75 w-20 bg-[#45e1b9]" />
         </div>
 
         <motion.div
@@ -72,7 +72,7 @@ export default function Pricing() {
             <motion.div
               key={plan.name}
               whileHover={{ y: plan.highlighted ? 0 : 8 }}
-              className={`overflow-hidden rounded-[16px] border-2 border-[#45e1b9] transition-all ${
+              className={`overflow-hidden rounded-2xl border-2 border-[#45e1b9] transition-all ${
                 plan.highlighted ? 'md:scale-105 md:-mt-6' : ''
               }`}
             >
@@ -85,7 +85,7 @@ export default function Pricing() {
               {/* Price Circle */}
               <div className="flex justify-center bg-[#1a2a45] px-8 py-8">
                 <div
-                  className={`flex h-[140px] w-[140px] items-center justify-center rounded-full border-2 ${
+                  className={`flex h-35 w-35 items-center justify-center rounded-full border-2 ${
                     plan.highlighted
                       ? 'border-0 bg-[#45e1b9]'
                       : 'border-white/30'
@@ -111,7 +111,7 @@ export default function Pricing() {
                 <ul className="space-y-4">
                   {plan.features.map((feature) => (
                     <li key={feature} className="flex items-center gap-3">
-                      <ChevronRight className="h-5 w-5 flex-shrink-0 text-[#45e1b9]" />
+                      <ChevronRight className="h-5 w-5 shrink-0 text-[#45e1b9]" />
                       <span className="text-[14px] text-white">{feature}</span>
                     </li>
                   ))}

@@ -41,16 +41,16 @@ const socialIcons = [
 export default function Team() {
   return (
     <section className="px-4 py-20 md:py-24" id="team" style={{ backgroundColor: '#0f1d35' }}>
-      <div className="mx-auto max-w-[1180px]">
+      <div className="mx-auto max-w-295">
         <div className="text-center">
-          <h2 className="text-[2.8rem] font-black tracking-[-0.05em] text-white md:text-[3.5rem]">
+          <h2 className="text-[2.8rem] font-black tracking-tighter text-white md:text-[3.5rem]">
             Our <span className="text-[#45e1b9]">Team</span>
           </h2>
 
-          <p className="mx-auto mt-5 max-w-[560px] text-[16px] leading-7 text-white/70">
+          <p className="mx-auto mt-5 max-w-140 text-[16px] leading-7 text-white/70">
             A passionate team of developers, designers, AI specialists, and digital strategists working together to build the next generation of digital products.</p>
 
-          <div className="mx-auto mt-5 h-[3px] w-[80px] bg-[#45e1b9]" />
+          <div className="mx-auto mt-5 h-0.75 w-20 bg-[#45e1b9]" />
         </div>
 
         <motion.div
@@ -67,7 +67,7 @@ export default function Team() {
               transition={{ duration: 0.3, ease: 'easeOut' }}
               className="group overflow-hidden rounded-[14px] shadow-[0_10px_30px_rgba(0,0,0,0.18)]"
             >
-              <div className="relative h-[360px] overflow-hidden">
+              <div className="relative h-90 overflow-hidden">
                 <motion.div
                   whileHover={{ scale: 1.08 }}
                   transition={{ duration: 0.4, ease: 'easeOut' }}
@@ -77,7 +77,7 @@ export default function Team() {
                   }}
                 />
 
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0f1d35] via-[#0f1d35]/20 to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-t from-[#0f1d35] via-[#0f1d35]/20 to-transparent" />
 
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
@@ -103,7 +103,7 @@ export default function Team() {
 
               <div className="flex items-center justify-center bg-[#1d2a4b] px-6 py-5 text-center">
                 <div>
-                  <div className="text-[2rem] font-bold tracking-[-0.05em] text-white">{member.name}</div>
+                  <div className="text-[2rem] font-bold tracking-tighter text-white">{member.name}</div>
                   <div className="mt-1 text-[14px] text-[#45e1b9]">{member.position}</div>
                 </div>
               </div>

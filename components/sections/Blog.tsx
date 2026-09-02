@@ -37,16 +37,16 @@ const blogPosts = [
 export default function Blog() {
   return (
     <section className="px-4 py-20 md:py-24" id="blog" style={{ backgroundColor: '#0f1d35' }}>
-      <div className="mx-auto max-w-[1180px]">
+      <div className="mx-auto max-w-295">
         <div className="text-center">
-          <h2 className="text-[2.8rem] font-black tracking-[-0.05em] text-white md:text-[3.5rem]">
+          <h2 className="text-[2.8rem] font-black tracking-tighter text-white md:text-[3.5rem]">
             Our <span className="text-[#45e1b9]">Blog</span>
           </h2>
 
-          <p className="mx-auto mt-5 max-w-[560px] text-[16px] leading-7 text-white/70">
+          <p className="mx-auto mt-5 max-w-140 text-[16px] leading-7 text-white/70">
            Insights, Ideas & Innovation for a Digital Future</p>
 
-          <div className="mx-auto mt-5 h-[3px] w-[80px] bg-[#45e1b9]" />
+          <div className="mx-auto mt-5 h-0.75 w-20 bg-[#45e1b9]" />
         </div>
 
         <motion.div
@@ -64,7 +64,7 @@ export default function Blog() {
               className="overflow-hidden rounded-[14px] border border-white/10 bg-[#1a2a45]"
             >
               {/* Featured Image with Author Avatar */}
-              <div className="relative h-[240px] overflow-hidden bg-gray-800">
+              <div className="relative h-60 overflow-hidden bg-gray-800">
                 <img
                   src={post.image}
                   alt={post.title}
