@@ -15,7 +15,7 @@ const team = [
     name: 'Ali Jaan',
     position: 'Co-Founder & AI Specialist',
     image:
-      '',
+      '/images/co-f.jpeg',
   },
   {
     name: 'Umer',
