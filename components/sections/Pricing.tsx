@@ -100,7 +100,6 @@ export default function Pricing() {
                     <div className={`text-[12px] font-bold ${
                       plan.highlighted ? 'text-[#0f1d35]' : 'text-white'
                     }`}>
-                      {plan.period}
                     </div>
                   </div>
                 </div>
