@@ -34,7 +34,7 @@ export default function Hero() {
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
           backgroundImage:
-            "linear-gradient(90deg, rgba(99, 88, 163, 0.82) 0%, rgba(82, 74, 149, 0.72) 30%, rgba(54, 51, 109, 0.8) 100%), url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1800&q=80')",
+            "linear-gradient(90deg, rgba(99, 88, 163, 0.82) 0%, rgba(82, 74, 149, 0.72) 30%, rgba(54, 51, 109, 0.8) 100%), url('/images/group.jfif')",
           backgroundPosition: 'center center',
         }}
       >
