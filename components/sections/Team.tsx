@@ -12,22 +12,28 @@ const team = [
       '/images/Founder.jfif',
   },
   {
-    name: 'Ali Jaan',
-    position: 'Co-Founder & AI Specialist',
+    name: 'Ahmad Noor',
+    position: 'Co-Founder & Sales Specialist',
     image:
-      '/images/co-f.jpeg',
+      '/images/10.png',
   },
   {
-    name: 'Umer',
-    position: 'Marketer',
+    name: 'Abbas',
+    position: 'AI Automation & Digital Growth',
     image:
-      '',
+      '/images/7.png',
   },
   {
-    name: 'James Duffy',
-    position: 'Developer',
+    name: 'Ali Hamza',
+    position: 'Full-Stack Developer',
     image:
-      'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80',
+      '/images/8.png',
+  },
+  {
+    name: 'Shah Zaib',
+    position: 'Head Of Sales Specialists',
+    image:
+      '/images/9.png',
   },
 ];
 

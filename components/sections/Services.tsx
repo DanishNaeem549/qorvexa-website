@@ -6,7 +6,7 @@ import { Globe, PenTool, MonitorSmartphone, MessageSquareText, BarChart3, Headph
 
 const services = [
   { icon: Globe, title: 'AI Solutions', description: 'AI agents, chatbots, RAG applications, automation, and intelligent business systems.' },
-  { icon: MonitorSmartphone, title: 'Web Development', description: 'Modern websites and web applications built with React, Next.js, Python, Node.js, and more.' },
+  { icon: MonitorSmartphone, title: 'Web Development', description: 'We design and develop fast, modern, mobile-first websites built around your customers and your business goals.' },
   { icon: PenTool, title: 'Mobile App Development', description: 'Scalable mobile applications designed around your customers' },
   { icon: MessageSquareText, title: 'WordPress Development', description: 'Professional, fast, responsive WordPress websites.' },
   { icon: BarChart3, title: 'SEO & Digital Growth', description: 'Technical SEO, content strategy, local SEO, and website optimization.' },

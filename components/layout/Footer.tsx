@@ -41,7 +41,7 @@ export default function Footer() {
           >
             <h3 className="mb-4 text-[clamp(1.5rem,2vw,2.1rem)] font-bold text-white">Qorvexa Technologies</h3>
             <p className="max-w-[420px] text-[0.95rem] leading-relaxed text-white/70">
-              Building modern digital products, intelligent software and scalable technology solutions.
+              Builds AI-powered solutions, modern websites, mobile applications, and custom software...
             </p>
 
             <div className="mt-6 flex gap-3">
@@ -92,7 +92,7 @@ export default function Footer() {
             <ul className="space-y-2.5">
               <li>
                 <a href="mailto:hello@qorvexa.com" className="break-all text-sm text-white/70 transition-colors hover:text-[#45e1b9]">
-                  contact@qorvexatechnologies.tech
+                  contact@qorvexatechnologie.tech
                 </a>
               </li>
               <li>
@@ -100,7 +100,7 @@ export default function Footer() {
                   +92 305 7950323
                 </a>
               </li>
-              <li className="text-sm text-white/70">Tech Hub, Innovation City</li>
+              <li className="text-sm text-white/70">Digital systems that help local businesses attract, convert, and grow.</li>
             </ul>
           </motion.div>
         </div>

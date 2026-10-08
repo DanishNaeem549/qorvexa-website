@@ -50,15 +50,19 @@ export default function About() {
               Who We Are
             </p>
 
-            <h3 className="max-w-[620px] text-[3rem] font-black leading-[0.96] tracking-[-0.05em] text-white md:text-[4.1rem]">
-              Technology Built Around Your Business.
+            <h3 className="max-w-[620px] text-[3rem] font-black leading-[0.96] tracking-[-0.05em] text-white md:text-[2.1rem]">
+             We Build Digital Systems That Help Businesses Grow
             </h3>
 
             <p className="max-w-[640px] text-[16px] leading-[1.9] text-white/80">
-             Qorvexa Technologies is a modern technology company focused on building intelligent, scalable, and high-performing digital solutions for startups, businesses, and entrepreneurs.</p>
+             At Qorvexa Technologies, we help local businesses turn technology into a competitive advantage.
+
+We build high-converting websites, AI-powered customer solutions, business automations, and custom digital systems designed around the way your business actually works.</p>
 
             <p className="max-w-[640px] text-[16px] leading-[1.9] text-white/80">
-              From AI-powered applications and business automation to modern websites and custom software platforms, Qorvexa Technologies combines innovative technology with thoughtful design to solve real business challenges.</p>
+              We believe technology should do more than make your business look modern. It should help you attract customers, capture leads, respond faster, save time, and grow.
+
+From a new website for a local contractor to an AI-powered customer support system or a fully customized business platform, we focus on building practical solutions that create real value.</p>
 
             <motion.div whileHover={{ x: 5 }} transition={{ duration: 0.3 }}>
               <a

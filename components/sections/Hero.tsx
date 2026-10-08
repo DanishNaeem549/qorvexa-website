@@ -66,22 +66,22 @@ export default function Hero() {
             className="text-[0.75rem] font-semibold uppercase tracking-[0.32em] md:text-[0.82rem]"
             style={{ color: '#00D99A' }}
           >
-            WELCOME TO
+          WEBSITES • AI AUTOMATION • DIGITAL GROWTH
           </motion.p>
 
           <motion.h1
             variants={itemVariants}
-            className="text-[clamp(2.6rem,6vw,5rem)] font-black leading-[0.96] tracking-[-0.06em]"
+            className="text-[1rem] font-semibold uppercase tracking-[0.32em] md:text-[2rem]"
             style={{ color: '#FFFFFF' }}
           >
-            <span className="block">QORVEXA TECHNOLOGIES</span>
+            <span className="block">Turn Your Local Business Into a Customer-Generating Machine.</span>
           </motion.h1>
 
           <motion.p
             variants={itemVariants}
             className="mx-auto max-w-[680px] text-[clamp(0.95rem,1.8vw,1.2rem)] leading-relaxed text-white/80"
           >
-            Qorvexa Technologies builds AI-powered solutions, modern websites, mobile applications, and custom software that help businesses innovate, automate, and grow.</motion.p>
+            We build high-converting websites, AI-powered customer systems, and smart automations that help local businesses across the USA, UK & Canada attract more customers, capture more leads, and save time.</motion.p>
 
           <motion.div variants={itemVariants} className="flex flex-col justify-center gap-4 pt-6 sm:flex-row">
             <Button href="#about" variant="primary" size="lg">
@@ -94,19 +94,7 @@ export default function Hero() {
         </motion.div>
       </div>
 
-      <motion.div
-        animate={{ y: [0, 10, 0] }}
-        transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut' }}
-        className="absolute bottom-8 left-1/2 z-10 -translate-x-1/2"
-      >
-        <div className="flex h-10 w-6 items-center justify-center rounded-full border-2 border-[#00D99A]/80">
-          <motion.div
-            animate={{ y: [0, 6, 0] }}
-            transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
-            className="h-2.5 w-1 rounded-full bg-[#00D99A]"
-          />
-        </div>
-      </motion.div>
+       
     </section>
   );
 }

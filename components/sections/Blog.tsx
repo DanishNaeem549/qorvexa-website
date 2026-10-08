@@ -18,10 +18,10 @@ const blogPosts = [
     id: 2,
     title: 'How Digital Marketing Can Help Your Business Grow',
     date: 'jan 3, 2025',
-    author: 'Founder',
+    author: 'CO-Founder',
     excerpt: 'Being online is not enough. Your customers need to find you. From SEO and social media to targeted advertising and content strategy, digital marketing gives businesses the ability to reach the right audience at the right time and generate qualified leads.',
     image: 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80',
-    authorImage: '/images/Founder.jfif',
+    authorImage: '/images/10.png',
   },
   {
     id: 3,
