@@ -19,7 +19,7 @@ const pricingPlans = [
     highlighted: false,
   },
   {
-    name: 'BUSINESS',
+    name: 'PREMIUM',
     price: '$499',
     description: 'Businesses serious about growth',
     features: [
@@ -32,7 +32,7 @@ const pricingPlans = [
     highlighted: true,
   },
   {
-    name: 'PREMIUM',
+    name: 'Customize Service',
     price: '$799',
     description: 'New businesses',
     features: [
@@ -120,7 +120,7 @@ export default function Pricing() {
               {/* Button */}
               <div className="bg-[#1a2a45] px-8 py-6 text-center">
                 <button className="rounded-full bg-[#45e1b9] px-8 py-3 font-bold text-[#0f1d35] transition-all hover:opacity-90">
-                  Contact Us
+                  Chat with Us on WhatsApp
                 </button>
               </div>
             </motion.div>

@@ -13,6 +13,7 @@ interface ButtonProps {
   onClick?: () => void;
   className?: string;
   type?: 'button' | 'submit' | 'reset';
+  disabled?: boolean;
 }
 
 const baseStyles =
@@ -42,8 +43,9 @@ export default function Button({
   onClick,
   className = '',
   type = 'button',
+  disabled = false,
 }: ButtonProps) {
-  const buttonClasses = `${baseStyles} ${variants[variant]} ${sizes[size]} ${className}`;
+  const buttonClasses = `${baseStyles} ${variants[variant]} ${sizes[size]} ${className} ${disabled ? 'cursor-not-allowed opacity-60' : ''}`;
 
   const content = (
     <>
@@ -56,10 +58,11 @@ export default function Button({
     return (
       <motion.a
         href={href}
-        whileHover={{ scale: 1.03 }}
-        whileTap={{ scale: 0.97 }}
+        whileHover={disabled ? undefined : { scale: 1.03 }}
+        whileTap={disabled ? undefined : { scale: 0.97 }}
         className={buttonClasses}
-        style={{ textDecoration: 'none', color: 'inherit' }}
+        style={{ textDecoration: 'none', color: 'inherit', pointerEvents: disabled ? 'none' : 'auto' }}
+        aria-disabled={disabled}
       >
         {content}
       </motion.a>
@@ -70,10 +73,11 @@ export default function Button({
     <motion.button
       type={type}
       onClick={onClick}
-      whileHover={{ scale: 1.03 }}
-      whileTap={{ scale: 0.97 }}
+      whileHover={disabled ? undefined : { scale: 1.03 }}
+      whileTap={disabled ? undefined : { scale: 0.97 }}
       className={buttonClasses}
       style={{ textDecoration: 'none', border: 'none' }}
+      disabled={disabled}
     >
       {content}
     </motion.button>

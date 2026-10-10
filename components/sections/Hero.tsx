@@ -84,11 +84,11 @@ export default function Hero() {
             We build high-converting websites, AI-powered customer systems, and smart automations that help local businesses across the USA, UK & Canada attract more customers, capture more leads, and save time.</motion.p>
 
           <motion.div variants={itemVariants} className="flex flex-col justify-center gap-4 pt-6 sm:flex-row">
-            <Button href="#about" variant="primary" size="lg">
+            <Button href="#portfolio" variant="primary" size="lg">
               Explore Our Work
             </Button>
             <Button href="#contact" variant="secondary" size="lg">
-              Contact Us
+              Get Started on WhatsApp
             </Button>
           </motion.div>
         </motion.div>

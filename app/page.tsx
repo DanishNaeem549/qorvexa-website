@@ -6,6 +6,7 @@ import Portfolio from "@/components/sections/Portfolio";
 import Stats from "@/components/sections/Stats";
 import Team from "@/components/sections/Team";
 import Pricing from "@/components/sections/Pricing";
+import FAQ from "@/components/sections/FAQ";
 import Testimonials from "@/components/sections/Testimonials";
 import Blog from "@/components/sections/Blog";
 import Contact from "@/components/sections/Contact";
@@ -43,6 +44,10 @@ export default function Home() {
 
         <section className="w-full min-w-0">
           <Pricing />
+        </section>
+
+        <section className="w-full min-w-0">
+          <FAQ />
         </section>
 
         <section className="w-full min-w-0">

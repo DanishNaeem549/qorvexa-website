@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Link from 'next/link';
 import { Mail, Share2, Globe, Heart } from 'lucide-react';
 import { motion } from 'framer-motion';
 
@@ -92,12 +93,12 @@ export default function Footer() {
             <ul className="space-y-2.5">
               <li>
                 <a href="mailto:hello@qorvexa.com" className="break-all text-sm text-white/70 transition-colors hover:text-[#45e1b9]">
-                  contact@qorvexatechnologie.tech
+                 info@qorvexatechnologie.tech
                 </a>
               </li>
               <li>
-                <a href="tel:+1234567890" className="text-sm text-white/70 transition-colors hover:text-[#45e1b9]">
-                  +92 305 7950323
+                <a href="tel:+1 (505) 585-1973" className="text-sm text-white/70 transition-colors hover:text-[#45e1b9]">
+                  +1 (505) 585-1973
                 </a>
               </li>
               <li className="text-sm text-white/70">Digital systems that help local businesses attract, convert, and grow.</li>
@@ -114,9 +115,9 @@ export default function Footer() {
               <a href="#" className="text-sm text-white/70 transition-colors hover:text-[#45e1b9]">
                 Privacy Policy
               </a>
-              <a href="#" className="text-sm text-white/70 transition-colors hover:text-[#45e1b9]">
+              <Link href="/terms-of-service" className="text-sm text-white/70 transition-colors hover:text-[#45e1b9]">
                 Terms of Service
-              </a>
+              </Link>
             </div>
           </div>
         </div>

@@ -5,7 +5,7 @@ import { MessageCircleMore } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 export default function WhatsAppButton() {
-  const whatsappNumber = '923057950323';
+  const whatsappNumber = '15055851973';
   const message = "Hi Qorvexa Technologies, I visited your website and I'm interested in your services. I'd like to discuss a project.";
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
 
