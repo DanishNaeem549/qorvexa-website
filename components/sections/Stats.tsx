@@ -22,7 +22,7 @@ export default function Stats() {
         <div className="mx-auto flex h-full max-w-7xl items-center justify-center gap-10 px-6 md:gap-16 lg:gap-20">
           {stats.map((stat) => (
             <div key={stat.label} className="flex min-w-0 flex-1 flex-col items-center text-center">
-              <div className="text-[2.2rem] font-bold tracking-tighter text-[#45e1b9] md:text-[3rem]">
+              <div className="text-[2.2rem] font-bold tracking-tighter text-[#0ce8b6] md:text-[3rem]">
                 {stat.value}
               </div>
               <div className="mt-2 text-[16px] font-medium text-white/85 md:text-[18px]">

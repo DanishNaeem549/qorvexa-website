@@ -3,130 +3,168 @@
 import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { ArrowRight, Bot, LayoutDashboard, Rocket, Wrench } from 'lucide-react';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
 
-const problems = [
+const blueprintSegments = [
   {
-    icon: LayoutDashboard,
-    tag: 'Web Development',
-    problem: 'Your website looks outdated, loads poorly, or fails to turn visitors into potential customers.',
-    solution:
-      'We design and develop modern, responsive websites that communicate your value, build trust, and make it easier for customers to take action.',
-    outcome: 'A stronger online presence and a better customer experience.',
+    label: 'PRODUCT STRATEGY',
+    position: 'left-1/2 top-[7%] -translate-x-1/2',
   },
   {
-    icon: Bot,
-    tag: 'AI & Automation',
-    problem:
-      'Your team spends valuable time answering repetitive questions, updating spreadsheets, and handling routine tasks manually.',
-    solution:
-      'We build AI-powered workflows, business automations, and intelligent assistants to reduce repetitive work and streamline everyday operations.',
-    outcome: 'More efficient workflows and more time for important work.',
+    label: 'WEB & MOBILE',
+    position: 'left-[70%] top-[20%] -translate-x-1/2',
   },
   {
-    icon: Wrench,
-    tag: 'Custom Software',
-    problem:
-      'Your tools do not communicate properly, information is scattered, and managing business operations becomes unnecessarily complicated.',
-    solution:
-      'We develop custom dashboards, management systems, API integrations, and software tailored to your business processes.',
-    outcome: 'Better visibility, smoother workflows, and more organized operations.',
+    label: 'AI & AUTOMATION',
+    position: 'left-[79%] top-1/2 -translate-x-1/2 -translate-y-1/2',
   },
   {
-    icon: Rocket,
-    tag: 'Digital Transformation',
-    problem:
-      'Your current digital setup cannot keep up with changing customer needs or growing operational complexity.',
-    solution:
-      'We build scalable digital platforms, integrate suitable technologies, and help modernize your systems as your business evolves.',
-    outcome: 'A more adaptable technology foundation for future growth.',
+    label: 'CUSTOM SOFTWARE',
+    position: 'left-[70%] top-[72%] -translate-x-1/2 -translate-y-1/2',
+  },
+  {
+    label: 'INDUSTRY SOLUTIONS',
+    position: 'left-1/2 top-[83%] -translate-x-1/2 -translate-y-1/2',
+  },
+  {
+    label: 'DIGITAL GROWTH',
+    position: 'left-[30%] top-[72%] -translate-x-1/2 -translate-y-1/2',
+  },
+  {
+    label: 'UX & EXPERIENCE',
+    position: 'left-[21%] top-1/2 -translate-x-1/2 -translate-y-1/2',
+  },
+  {
+    label: 'INTEGRATIONS',
+    position: 'left-[30%] top-[20%] -translate-x-1/2 -translate-y-1/2',
+  },
+];
+
+const pillars = [
+  {
+    number: '01',
+    title: 'Partner',
+    description: 'Build a clear digital roadmap around your business goals and customer needs.',
+    color: 'bg-[#0ce8b6]',
+    text: 'text-[#071b49]',
+  },
+  {
+    number: '02',
+    title: 'Engineer',
+    description: 'Create dependable websites, apps, and software tailored to the way you work.',
+    color: 'bg-[#86dfbd]',
+    text: 'text-[#071b49]',
+  },
+  {
+    number: '03',
+    title: 'Transform',
+    description: 'Connect systems, automate routine work, and put practical AI to use.',
+    color: 'bg-[#45bb72]',
+    text: 'text-[#071b49]',
+  },
+  {
+    number: '04',
+    title: 'Pioneering Growth',
+    description: 'Keep improving your digital experience as your business and customers evolve.',
+    color: 'bg-[#071b49]',
+    text: 'text-white',
   },
 ];
 
 export default function Team() {
   return (
-    <section className="px-4 py-20 md:py-24" id="team" style={{ backgroundColor: '#0f1d35' }}>
-      <div className="mx-auto max-w-[1280px]">
-        <div className="mx-auto max-w-4xl text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.24em] text-[#45e1b9]">PROBLEMS WE SOLVE</p>
-          <h2 className="mt-4 text-4xl font-black tracking-[-0.06em] text-white sm:text-5xl md:text-[3.35rem]">
-            Your Business Has Challenges. <span className="text-[#45e1b9]">We Build the Solutions.</span>
-          </h2>
-          <p className="mx-auto mt-5 max-w-3xl text-base leading-7 text-white/70 sm:text-lg">
-            Disconnected systems, outdated websites, and repetitive manual work can slow business growth.
-            Qorvexa Technologies builds modern digital solutions that help businesses simplify operations,
-            improve customer experiences, and work more efficiently.
-          </p>
-          <div className="mx-auto mt-6 h-[3px] w-20 bg-[#45e1b9]" />
-        </div>
-
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="mt-14 grid gap-6 md:grid-cols-2 xl:grid-cols-4"
-        >
-          {problems.map(({ icon: Icon, tag, problem, solution, outcome }, index) => (
-            <motion.article
-              key={tag}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.35, delay: index * 0.08 }}
-              whileHover={{ y: -8 }}
-              className="group flex h-full flex-col rounded-[26px] border border-white/10 bg-[#111f36] p-5 shadow-[0_12px_32px_rgba(0,0,0,0.18)] transition-all duration-300 hover:border-[#45e1b9]/60 hover:shadow-[0_16px_36px_rgba(69,225,185,0.12)]"
-            >
-              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#45e1b9]/12 text-[#45e1b9]">
-                <Icon className="h-5 w-5" />
-              </div>
-
-              <div className="mb-4 inline-flex w-fit rounded-full border border-[#45e1b9]/40 bg-[#45e1b9]/10 px-2.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#45e1b9]">
-                {tag}
-              </div>
-
-              <h3 className="text-xl font-bold tracking-[-0.04em] text-white">Problem</h3>
-              <p className="mt-2 text-sm leading-7 text-white/70">{problem}</p>
-
-              <div className="mt-5 rounded-2xl border border-white/10 bg-white/5 p-4">
-                <p className="text-sm font-semibold uppercase tracking-[0.12em] text-[#45e1b9]">Solution</p>
-                <p className="mt-2 text-sm leading-7 text-white/75">{solution}</p>
-              </div>
-
-              <div className="mt-5 border-t border-white/10 pt-4">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#45e1b9]">Outcome</p>
-                <p className="mt-2 text-sm leading-6 text-white/80">{outcome}</p>
-              </div>
-            </motion.article>
-          ))}
-        </motion.div>
-
-        <div className="mt-16 text-center">
-          <h3 className="text-3xl font-black tracking-[-0.05em] text-white sm:text-[2.5rem]">
-            Let&apos;s Solve Your Next Business Challenge.
-          </h3>
-          <p className="mx-auto mt-4 max-w-2xl text-base leading-7 text-white/70">
-            Tell us what is slowing your business down. We&apos;ll explore a practical digital solution that fits your goals.
-          </p>
-
-          <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
+    <section className="relative isolate bg-white pb-16 sm:pb-20" id="team" aria-labelledby="blueprint-heading">
+      <div className="bg-[#c8f8e5] px-5 pb-14 pt-14 sm:px-8 sm:pb-16 sm:pt-16 lg:pb-20 lg:pt-20">
+        <div className="mx-auto grid max-w-330 items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(320px,0.9fr)] lg:gap-14">
+          <div className="relative">
+            <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.26em] text-[#25a965] lg:hidden">Success Blueprint</p>
+            <p aria-hidden="true" className="absolute -left-8 top-1/2 hidden -translate-y-1/2 text-[10px] font-bold uppercase tracking-[0.32em] text-[#25a965] [writing-mode:vertical-rl] rotate-180 lg:block">
+              Success Blueprint
+            </p>
+            <h2 id="blueprint-heading" className="max-w-150 text-[32px] font-extrabold leading-[1.08] text-[#071b49] sm:text-[38px] lg:text-[42px]">
+              Guide your business to unmatched growth.
+            </h2>
+            <p className="mt-5 max-w-140 text-[15px] leading-6 text-[#18365e] sm:text-base sm:leading-7">
+              Strong businesses keep adapting. Qorvexa helps you identify what is slowing progress, then brings strategy, design, engineering, and technology together to move your business forward.
+            </p>
+            <p className="mt-4 max-w-140 text-[15px] leading-6 text-[#18365e] sm:text-base sm:leading-7">
+              From a better website to custom software, AI-enabled workflows, and connected systems, we build practical solutions around your customers, operations, and goals.
+            </p>
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#45e1b9] px-7 py-3.5 text-base font-semibold text-[#0f1d35] shadow-[0_12px_30px_rgba(69,225,185,0.25)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_16px_32px_rgba(69,225,185,0.35)]"
+              className="group mt-6 inline-flex min-h-12 items-center gap-5 rounded-full bg-[#071b49] px-6 text-sm font-semibold text-white no-underline shadow-[8px_8px_0_rgba(7,27,73,0.14)] transition duration-200 hover:-translate-y-0.5 hover:bg-[#0b3472] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#087850] sm:mt-7 sm:px-7 sm:text-base"
             >
-              Discuss Your Project
-              <ArrowRight className="h-4 w-4" />
+              Start your growth journey
+              <ArrowUpRight aria-hidden="true" className="h-4 w-4 text-[#0ce8b6] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </Link>
+          </div>
 
-            <Link
-              href="/#services"
-              className="inline-flex items-center justify-center gap-2 rounded-full border border-[#45e1b9] bg-transparent px-7 py-3.5 text-base font-semibold text-[#45e1b9] transition-colors duration-300 hover:bg-[#45e1b9]/10"
+          <div
+            role="img"
+            aria-label="Qorvexa success blueprint: product strategy, web and mobile, AI and automation, custom software, industry solutions, digital growth, user experience, and integrations."
+            className="relative mx-auto aspect-square w-full max-w-[340px] rounded-full bg-[#071b49] p-[27px] shadow-[0_18px_36px_rgba(7,27,73,0.18)] sm:max-w-[360px] sm:p-[30px]"
+          >
+            <span aria-hidden="true" className="absolute left-1/2 top-[8px] z-20 w-[190px] -translate-x-1/2 text-center text-[7px] font-bold uppercase tracking-[0.2em] text-white/85 sm:top-[9px]">
+              Strategy / Technology / Growth
+            </span>
+            <span aria-hidden="true" className="absolute bottom-[8px] left-1/2 z-20 -translate-x-1/2 text-[7px] font-bold uppercase tracking-[0.22em] text-white/85">
+              Plan / Build / Grow
+            </span>
+            <span aria-hidden="true" className="absolute left-[6px] top-1/2 z-20 -translate-y-1/2 -rotate-90 text-[7px] font-bold uppercase tracking-[0.2em] text-white/70">
+              Qorvexa
+            </span>
+            <span aria-hidden="true" className="absolute right-[6px] top-1/2 z-20 -translate-y-1/2 rotate-90 text-[7px] font-bold uppercase tracking-[0.2em] text-white/70">
+              Qorvexa
+            </span>
+
+            <div
+              className="relative h-full w-full overflow-hidden rounded-full"
+              style={{
+                background: 'conic-gradient(from -22.5deg, #09e8b7 0deg 45deg, #a4f2d5 45deg 90deg, #72e2bd 90deg 135deg, #42bd77 135deg 180deg, #43bd77 180deg 225deg, #08dfb1 225deg 270deg, #8cebc8 270deg 315deg, #b8f6df 315deg 360deg)',
+              }}
             >
-              Explore Our Services
-            </Link>
+              <div aria-hidden="true" className="absolute inset-0 rounded-full" style={{ backgroundImage: 'repeating-conic-gradient(from -22.5deg, rgba(7,27,73,0.72) 0deg 1deg, transparent 1deg 45deg)' }} />
+              {blueprintSegments.map(({ label, position }) => (
+                <span key={label} className={`absolute z-10 w-[58px] -translate-y-1/2 text-center text-[6px] font-extrabold uppercase leading-[1.25] text-[#071b49] sm:w-[64px] sm:text-[7px] ${position}`}>
+                  {label}
+                </span>
+              ))}
+              <div className="absolute left-1/2 top-1/2 z-10 flex h-[88px] w-[88px] -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border border-white/50 bg-[#071b49] text-center text-[9px] font-bold uppercase leading-[1.3] tracking-[0.06em] text-white shadow-[0_4px_14px_rgba(7,27,73,0.22)] sm:h-24 sm:w-24">
+                Success
+                <span className="text-[#8beadf]">Blueprint</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
+
+      <motion.div
+        initial={{ opacity: 0, y: 18 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.45 }}
+        className="relative z-10 mx-auto -mt-5 grid max-w-330 grid-cols-1 gap-3 px-5 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:gap-4"
+      >
+        {pillars.map(({ number, title, description, color, text }, index) => (
+          <motion.article
+            key={number}
+            initial={{ opacity: 0, y: 14 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.35, delay: index * 0.07 }}
+            className={`relative flex min-h-[150px] flex-col rounded-[4px] p-5 ${color} ${text} sm:min-h-[160px] sm:p-6`}
+          >
+            <p className="text-[10px] font-bold uppercase tracking-[0.2em] opacity-75">{number}</p>
+            <h3 className="mt-2 text-base font-extrabold leading-tight sm:text-lg">{title}</h3>
+            <p className="mt-3 max-w-[240px] text-[13px] leading-[1.55] opacity-90">{description}</p>
+            {index < pillars.length - 1 && (
+              <span aria-hidden="true" className="absolute -right-3 top-1/2 z-20 hidden h-7 w-7 -translate-y-1/2 items-center justify-center rounded-full border-[3px] border-white bg-[#b8f6df] text-[#087850] lg:flex">
+                <ArrowRight className="h-3.5 w-3.5" />
+              </span>
+            )}
+          </motion.article>
+        ))}
+      </motion.div>
     </section>
   );
 }

@@ -17,15 +17,15 @@ interface ButtonProps {
 }
 
 const baseStyles =
-  'inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-all duration-300 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#45e1b9] focus-visible:ring-offset-2 focus-visible:ring-offset-[#17154A] active:scale-[0.98]';
+  'inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-all duration-300 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0ce8b6] focus-visible:ring-offset-2 focus-visible:ring-offset-[#071b49] active:scale-[0.98]';
 
 const variants = {
   primary:
-    'bg-[#45e1b9] text-[#0f1d35] shadow-[0_12px_30px_rgba(69,225,185,0.25)] hover:-translate-y-0.5 hover:shadow-[0_16px_32px_rgba(69,225,185,0.35)]',
+    'bg-[#0ce8b6] text-[#071b49] shadow-[0_12px_30px_rgba(12,232,182,0.25)] hover:-translate-y-0.5 hover:shadow-[0_16px_32px_rgba(12,232,182,0.35)]',
   secondary:
-    'border border-[#45e1b9] bg-transparent text-[#45e1b9] hover:-translate-y-0.5 hover:bg-[#45e1b9] hover:text-[#0f1d35]',
+    'border border-[#0ce8b6] bg-transparent text-[#0ce8b6] hover:-translate-y-0.5 hover:bg-[#0ce8b6] hover:text-[#071b49]',
   ghost:
-    'text-[#45e1b9] bg-transparent hover:text-white hover:bg-[#45e1b9]/10',
+    'text-[#0ce8b6] bg-transparent hover:text-white hover:bg-[#0ce8b6]/10',
 };
 
 const sizes = {
@@ -61,7 +61,7 @@ export default function Button({
         whileHover={disabled ? undefined : { scale: 1.03 }}
         whileTap={disabled ? undefined : { scale: 0.97 }}
         className={buttonClasses}
-        style={{ textDecoration: 'none', color: 'inherit', pointerEvents: disabled ? 'none' : 'auto' }}
+        style={{ textDecoration: 'none', pointerEvents: disabled ? 'none' : 'auto' }}
         aria-disabled={disabled}
       >
         {content}

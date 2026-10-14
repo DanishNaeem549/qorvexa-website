@@ -1,6 +1,6 @@
 export default function Hero() {
   return (
-    <section className="relative isolate overflow-hidden bg-[#2f2a65]">
+    <section className="relative isolate overflow-hidden bg-[#071b49]">
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
@@ -13,7 +13,7 @@ export default function Hero() {
 
       <div className="relative mx-auto flex min-h-[560px] max-w-[1180px] items-center justify-center px-4 md:px-8">
         <div className="max-w-[760px] text-center">
-          <p className="text-[12px] font-semibold uppercase tracking-[0.38em] text-[#4fe2bb]">
+          <p className="text-[12px] font-semibold uppercase tracking-[0.38em] text-[#0ce8b6]">
             WELCOME TO
           </p>
 
@@ -28,7 +28,7 @@ export default function Hero() {
           <div className="mt-8 flex items-center justify-center gap-4">
             <a
               href="#about"
-              className="rounded-full bg-[#42dfb2] px-8 py-3 text-sm font-semibold text-[#0f163f] shadow-[0_8px_20px_rgba(66,223,178,0.35)] transition hover:brightness-105"
+              className="rounded-full bg-[#0ce8b6] px-8 py-3 text-sm font-semibold text-[#071b49] shadow-[0_8px_20px_rgba(66,223,178,0.35)] transition hover:brightness-105"
             >
               Explore Our Work
             </a>

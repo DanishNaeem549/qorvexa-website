@@ -20,7 +20,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${inter.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-[#f5f3f1] text-[#171717]">
+      <body className="min-h-full flex flex-col bg-[#f2fcf7] text-[#071b49]">
         {children}
         <WhatsAppButton />
       </body>

@@ -18,7 +18,7 @@ export default function Navbar() {
 
           <div className="hidden items-center gap-7 text-[13px] font-medium text-white/90 md:flex">
             {links.map((link) => (
-              <a key={link} href={`#${link.toLowerCase()}`} className="transition hover:text-[#46e3bb]">
+              <a key={link} href={`#${link.toLowerCase()}`} className="transition hover:text-[#0ce8b6]">
                 {link}
               </a>
             ))}

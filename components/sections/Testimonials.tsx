@@ -24,10 +24,10 @@ export default function Testimonials() {
             'url("https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1600&q=80")',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
-          backgroundColor: '#1a1a4d',
+          backgroundColor: '#071b49',
         }}
       >
-        <div className="absolute inset-0 bg-linear-to-r from-[#1a1a4d]/95 via-[#1a1a4d]/80 to-[#1a1a4d]/60" />
+        <div className="absolute inset-0 bg-linear-to-r from-[#071b49]/95 via-[#071b49]/80 to-[#071b49]/60" />
       </div>
 
       {/* Content */}
@@ -46,14 +46,14 @@ export default function Testimonials() {
 
           {/* Avatar and Author */}
           <div className="flex flex-col items-center">
-            <div className="mb-4 h-24 w-24 overflow-hidden rounded-full border-4 border-[#45e1b9] bg-white">
+            <div className="mb-4 h-24 w-24 overflow-hidden rounded-full border-4 border-[#0ce8b6] bg-white">
               <img
                 src={testimonials[0].image}
                 alt={testimonials[0].author}
                 className="h-full w-full object-cover"
               />
             </div>
-            <h3 className="text-[20px] font-bold text-[#45e1b9]">
+            <h3 className="text-[20px] font-bold text-[#0ce8b6]">
               {testimonials[0].author}
             </h3>
           </div>

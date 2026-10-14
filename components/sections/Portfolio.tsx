@@ -62,17 +62,17 @@ export default function Portfolio() {
   const [selectedProject, setSelectedProject] = useState<typeof projects[0] | null>(null);
 
   return (
-    <section className="px-4 py-20 md:py-24" id="portfolio" style={{ backgroundColor: '#0e1d35' }}>
+    <section className="bg-white px-4 py-20 md:py-24" id="portfolio">
       <div className="mx-auto max-w-295">
         <div className="text-center">
-          <h2 className="text-[2.8rem] font-black tracking-tighter text-white md:text-[3.5rem]">
-            Our <span className="text-[#45e1b9]">Portfolio</span>
+          <h2 className="text-[2.8rem] font-black tracking-tighter text-[#071b49] md:text-[3.5rem]">
+            Our <span className="text-[#0ce8b6]">Portfolio</span>
           </h2>
 
-          <p className="mx-auto mt-5 max-w-140 text-[16px] leading-7 text-white/70">
+          <p className="mx-auto mt-5 max-w-140 text-[16px] leading-7 text-[#526982]">
            Explore selected projects developed by the Qorvexa Technologies team across AI, web applications, business software, and digital platforms. </p>
 
-          <div className="mx-auto mt-5 h-0.75 w-20 bg-[#45e1b9]" />
+          <div className="mx-auto mt-5 h-0.75 w-20 bg-[#0ce8b6]" />
         </div>
 
         <div className="mt-12 flex flex-wrap items-center justify-center gap-4">
@@ -87,8 +87,8 @@ export default function Portfolio() {
                 className={[
                   'rounded-full border px-7 py-2.5 text-[14px] font-bold transition-all duration-200',
                   active
-                    ? 'border-[#45e1b9] bg-[#45e1b9] text-[#0e1d35] shadow-[0_8px_20px_rgba(69,225,185,0.3)]'
-                    : 'border-white/60 bg-transparent text-white hover:border-[#45e1b9] hover:text-[#45e1b9]',
+                    ? 'border-[#0ce8b6] bg-[#0ce8b6] text-[#071b49] shadow-[0_8px_20px_rgba(12,232,182,0.3)]'
+                    : 'border-[#9ab6a8] bg-white text-[#18365e] hover:border-[#087850] hover:text-[#087850]',
                 ].join(' ')}
               >
                 {category}
@@ -140,13 +140,13 @@ export default function Portfolio() {
                   <motion.button
                     whileHover={{ scale: 1.15 }}
                     whileTap={{ scale: 0.95 }}
-                    className="flex h-12 w-12 items-center justify-center rounded-full bg-[#45e1b9] transition-all hover:shadow-[0_0_20px_rgba(69,225,185,0.6)]"
+                    className="flex h-12 w-12 items-center justify-center rounded-full bg-[#0ce8b6] transition-all hover:shadow-[0_0_20px_rgba(12,232,182,0.6)]"
                     onClick={(e) => {
                       e.stopPropagation();
                       setSelectedProject(project);
                     }}
                   >
-                    <Search className="h-6 w-6 text-[#0e1d35]" />
+                    <Search className="h-6 w-6 text-[#071b49]" />
                   </motion.button>
                   
                   <motion.a
@@ -156,9 +156,9 @@ export default function Portfolio() {
                     whileHover={{ scale: 1.15 }}
                     whileTap={{ scale: 0.95 }}
                     onClick={(e) => e.stopPropagation()}
-                    className="flex h-12 w-12 items-center justify-center rounded-full bg-[#45e1b9] transition-all hover:shadow-[0_0_20px_rgba(69,225,185,0.6)]"
+                    className="flex h-12 w-12 items-center justify-center rounded-full bg-[#0ce8b6] transition-all hover:shadow-[0_0_20px_rgba(12,232,182,0.6)]"
                   >
-                    <ExternalLink className="h-6 w-6 text-[#0e1d35]" />
+                    <ExternalLink className="h-6 w-6 text-[#071b49]" />
                   </motion.a>
                 </div>
               </motion.div>
@@ -183,16 +183,16 @@ export default function Portfolio() {
               exit={{ scale: 0.8, opacity: 0 }}
               transition={{ duration: 0.3 }}
               onClick={(e) => e.stopPropagation()}
-              className="relative max-h-[90vh] w-full max-w-2xl overflow-hidden rounded-[14px] bg-[#1a2a45]"
+              className="relative max-h-[90vh] w-full max-w-2xl overflow-hidden rounded-[14px] bg-[#0b3472]"
             >
               {/* Close Button */}
               <motion.button
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.95 }}
                 onClick={() => setSelectedProject(null)}
-                className="absolute right-4 top-4 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-[#45e1b9]/20 transition-all hover:bg-[#45e1b9]/40"
+                className="absolute right-4 top-4 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-[#0ce8b6]/20 transition-all hover:bg-[#0ce8b6]/40"
               >
-                <X className="h-6 w-6 text-[#45e1b9]" />
+                <X className="h-6 w-6 text-[#0ce8b6]" />
               </motion.button>
 
               {/* Image */}
@@ -222,7 +222,7 @@ export default function Portfolio() {
                     rel="noopener noreferrer"
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
-                    className="inline-flex items-center gap-2 rounded-full bg-[#45e1b9] px-8 py-3 font-bold text-[#0e1d35] transition-all hover:opacity-90"
+                    className="inline-flex items-center gap-2 rounded-full bg-[#0ce8b6] px-8 py-3 font-bold text-[#071b49] transition-all hover:opacity-90"
                   >
                     <ExternalLink className="h-5 w-5" />
                     Visit Project

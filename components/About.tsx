@@ -1,11 +1,11 @@
 export default function About() {
   return (
-    <section id="about" className="bg-[#f5f3f1] py-20 md:py-24">
+    <section id="about" className="bg-[#f2fcf7] py-20 md:py-24">
       <div className="mx-auto max-w-[1180px] px-4 md:px-8">
         <div className="grid items-center gap-14 md:grid-cols-[1.06fr_0.94fr]">
           <div className="max-w-[520px]">
-            <p className="text-[12px] font-semibold uppercase tracking-[0.24em] text-[#42dfb2]">Who We Are</p>
-            <h2 className="mt-5 text-4xl font-black leading-[1.1] tracking-[-0.04em] text-[#1f2137] md:text-[3rem]">
+            <p className="text-[12px] font-semibold uppercase tracking-[0.24em] text-[#0ce8b6]">Who We Are</p>
+            <h2 className="mt-5 text-4xl font-black leading-[1.1] tracking-[-0.04em] text-[#071b49] md:text-[3rem]">
               Technology Built Around Your Business.
             </h2>
 
@@ -17,7 +17,7 @@ export default function About() {
 
             <a
               href="#services"
-              className="mt-8 inline-flex rounded-full bg-[#42dfb2] px-7 py-3 text-sm font-semibold text-[#0f163f] shadow-[0_8px_20px_rgba(66,223,178,0.2)] transition hover:brightness-105"
+              className="mt-8 inline-flex rounded-full bg-[#0ce8b6] px-7 py-3 text-sm font-semibold text-[#071b49] shadow-[0_8px_20px_rgba(66,223,178,0.2)] transition hover:brightness-105"
             >
               Our mission
             </a>

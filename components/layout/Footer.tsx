@@ -19,7 +19,7 @@ export default function Footer() {
     },
     {
       title: 'Resources',
-      links: ['Blog', 'Case Studies', 'FAQ'],
+      links: ['Case Studies', 'FAQ'],
     },
   ];
 
@@ -31,7 +31,7 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="px-4 py-16 md:py-20" style={{ backgroundColor: '#101827' }}>
+    <footer className="px-4 py-16 md:py-20" style={{ backgroundColor: '#071b49' }}>
       <div className="mx-auto max-w-[1280px]">
         <div className="mb-12 grid grid-cols-1 gap-10 md:grid-cols-5">
           <motion.div
@@ -54,7 +54,7 @@ export default function Footer() {
                     href={social.href}
                     whileHover={{ scale: 1.12, y: -2 }}
                     whileTap={{ scale: 0.96 }}
-                    className="flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white/70 transition-colors hover:border-[#45e1b9]/60 hover:text-[#45e1b9]"
+                    className="flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white/70 transition-colors hover:border-[#0ce8b6]/60 hover:text-[#0ce8b6]"
                     aria-label="Social link"
                   >
                     <Icon className="h-4 w-4" />
@@ -71,11 +71,11 @@ export default function Footer() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: index * 0.08 }}
             >
-              <h4 className="mb-4 text-base font-semibold text-[#45e1b9]">{section.title}</h4>
+              <h4 className="mb-4 text-base font-semibold text-[#0ce8b6]">{section.title}</h4>
               <ul className="space-y-2.5">
                 {section.links.map((link) => (
                   <li key={link}>
-                    <a href="#" className="text-sm text-white/70 transition-colors hover:text-[#45e1b9]">
+                    <a href="#" className="text-sm text-white/70 transition-colors hover:text-[#0ce8b6]">
                       {link}
                     </a>
                   </li>
@@ -89,15 +89,15 @@ export default function Footer() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.24 }}
           >
-            <h4 className="mb-4 text-base font-semibold text-[#45e1b9]">Contact</h4>
+            <h4 className="mb-4 text-base font-semibold text-[#0ce8b6]">Contact</h4>
             <ul className="space-y-2.5">
               <li>
-                <a href="mailto:hello@qorvexa.com" className="break-all text-sm text-white/70 transition-colors hover:text-[#45e1b9]">
+                <a href="mailto:hello@qorvexa.com" className="break-all text-sm text-white/70 transition-colors hover:text-[#0ce8b6]">
                  info@qorvexatechnologie.tech
                 </a>
               </li>
               <li>
-                <a href="tel:+1 (505) 585-1973" className="text-sm text-white/70 transition-colors hover:text-[#45e1b9]">
+                <a href="tel:+1 (505) 585-1973" className="text-sm text-white/70 transition-colors hover:text-[#0ce8b6]">
                   +1 (505) 585-1973
                 </a>
               </li>
@@ -112,10 +112,10 @@ export default function Footer() {
               © {currentYear} Qorvexa Technologies. All Rights Reserved.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-6 md:justify-end">
-              <a href="#" className="text-sm text-white/70 transition-colors hover:text-[#45e1b9]">
+              <a href="#" className="text-sm text-white/70 transition-colors hover:text-[#0ce8b6]">
                 Privacy Policy
               </a>
-              <Link href="/terms-of-service" className="text-sm text-white/70 transition-colors hover:text-[#45e1b9]">
+              <Link href="/terms-of-service" className="text-sm text-white/70 transition-colors hover:text-[#0ce8b6]">
                 Terms of Service
               </Link>
             </div>

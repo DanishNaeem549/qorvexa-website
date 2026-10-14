@@ -29,7 +29,7 @@ export default function SectionHeading({
           transition={{ duration: 0.5, delay: 0.1 }}
           viewport={{ once: true }}
           className="text-sm font-semibold uppercase tracking-wider mb-2"
-          style={{ color: '#00D99A' }}
+          style={{ color: '#0ce8b6' }}
         >
           {label}
         </motion.p>
@@ -40,13 +40,13 @@ export default function SectionHeading({
         transition={{ duration: 0.5, delay: 0.2 }}
         viewport={{ once: true }}
         className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4"
-        style={{ color: '#171717' }}
+        style={{ color: '#071b49' }}
       >
         {/* Highlight the last word in green */}
         {title.split(' ').map((word, index, words) => (
           <span key={word + index}>
             {index === words.length - 1 ? (
-              <span style={{ color: '#00D99A' }}>{word}</span>
+              <span style={{ color: '#0ce8b6' }}>{word}</span>
             ) : (
               word + ' '
             )}
@@ -61,7 +61,7 @@ export default function SectionHeading({
         transition={{ duration: 0.6, delay: 0.3 }}
         viewport={{ once: true }}
         className="h-1 mx-auto mb-6 rounded-full"
-        style={{ backgroundColor: '#00D99A' }}
+        style={{ backgroundColor: '#0ce8b6' }}
       />
 
       {description && (

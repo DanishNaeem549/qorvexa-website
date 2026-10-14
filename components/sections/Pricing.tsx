@@ -48,17 +48,17 @@ const pricingPlans = [
 
 export default function Pricing() {
   return (
-    <section className="px-4 py-20 md:py-24" id="pricing" style={{ backgroundColor: '#0f1d35' }}>
+    <section className="bg-white px-4 py-20 md:py-24" id="pricing">
       <div className="mx-auto max-w-295">
         <div className="text-center">
-          <h2 className="text-[2.8rem] font-black tracking-tighter text-white md:text-[3.5rem]">
-            Our <span className="text-[#45e1b9]">Pricing</span>
+          <h2 className="text-[2.8rem] font-black tracking-tighter text-[#071b49] md:text-[3.5rem]">
+            Our <span className="text-[#0ce8b6]">Pricing</span>
           </h2>
 
-          <p className="mx-auto mt-5 max-w-140 text-[16px] leading-7 text-white/70">
+          <p className="mx-auto mt-5 max-w-140 text-[16px] leading-7 text-[#526982]">
             Choose the right solution to build your brand, reach more customers, and turn your online presence into real business growth.</p>
 
-          <div className="mx-auto mt-5 h-0.75 w-20 bg-[#45e1b9]" />
+          <div className="mx-auto mt-5 h-0.75 w-20 bg-[#0ce8b6]" />
         </div>
 
         <motion.div
@@ -72,54 +72,50 @@ export default function Pricing() {
             <motion.div
               key={plan.name}
               whileHover={{ y: plan.highlighted ? 0 : 8 }}
-              className={`overflow-hidden rounded-2xl border-2 border-[#45e1b9] transition-all ${
+              className={`overflow-hidden rounded-2xl border-2 border-[#b7f5df] bg-white shadow-[0_14px_34px_rgba(7,27,73,0.08)] transition-all ${
                 plan.highlighted ? 'md:scale-105 md:-mt-6' : ''
               }`}
             >
               {/* Header */}
-              <div className="bg-[#45e1b9] px-8 py-6 text-center">
-                <h3 className="text-[24px] font-bold text-[#0f1d35]">{plan.name}</h3>
-                <p className="mt-1 text-[14px] text-[#0f1d35]/80">{plan.description}</p>
+              <div className="bg-[#0ce8b6] px-8 py-6 text-center">
+                <h3 className="text-[24px] font-bold text-[#071b49]">{plan.name}</h3>
+                <p className="mt-1 text-[14px] text-[#071b49]/80">{plan.description}</p>
               </div>
 
               {/* Price Circle */}
-              <div className="flex justify-center bg-[#1a2a45] px-8 py-8">
+              <div className="flex justify-center bg-[#eafbf4] px-8 py-8">
                 <div
                   className={`flex h-35 w-35 items-center justify-center rounded-full border-2 ${
                     plan.highlighted
-                      ? 'border-0 bg-[#45e1b9]'
-                      : 'border-white/30'
+                      ? 'border-0 bg-[#0ce8b6]'
+                      : 'border-[#86dfbd]'
                   }`}
                 >
                   <div className="text-center">
                     <div className={`text-[48px] font-bold ${
-                      plan.highlighted ? 'text-[#0f1d35]' : 'text-white'
+                      'text-[#071b49]'
                     }`}>
                       {plan.price}
-                    </div>
-                    <div className={`text-[12px] font-bold ${
-                      plan.highlighted ? 'text-[#0f1d35]' : 'text-white'
-                    }`}>
                     </div>
                   </div>
                 </div>
               </div>
 
               {/* Features */}
-              <div className="border-t border-white/10 bg-[#1a2a45] px-8 py-6">
+              <div className="border-t border-[#e2f3ea] bg-white px-8 py-6">
                 <ul className="space-y-4">
                   {plan.features.map((feature) => (
                     <li key={feature} className="flex items-center gap-3">
-                      <ChevronRight className="h-5 w-5 shrink-0 text-[#45e1b9]" />
-                      <span className="text-[14px] text-white">{feature}</span>
+                      <ChevronRight className="h-5 w-5 shrink-0 text-[#0ce8b6]" />
+                      <span className="text-[14px] text-[#18365e]">{feature}</span>
                     </li>
                   ))}
                 </ul>
               </div>
 
               {/* Button */}
-              <div className="bg-[#1a2a45] px-8 py-6 text-center">
-                <button className="rounded-full bg-[#45e1b9] px-8 py-3 font-bold text-[#0f1d35] transition-all hover:opacity-90">
+              <div className="bg-white px-8 pb-6 text-center">
+                <button className="rounded-full bg-[#0ce8b6] px-8 py-3 font-bold text-[#071b49] transition-all hover:opacity-90">
                   Chat with Us on WhatsApp
                 </button>
               </div>

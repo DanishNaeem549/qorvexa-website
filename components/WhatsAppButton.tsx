@@ -31,7 +31,7 @@ export default function WhatsAppButton() {
         background: 'linear-gradient(135deg, #25d366 0%, #1fae57 100%)',
       }}
     >
-      <span className="pointer-events-none absolute -top-12 right-0 whitespace-nowrap rounded-full bg-[#0f1d35] px-3 py-1 text-[11px] font-medium text-white opacity-0 shadow-lg transition-opacity duration-200 group-hover:opacity-100">
+      <span className="pointer-events-none absolute -top-12 right-0 whitespace-nowrap rounded-full bg-[#071b49] px-3 py-1 text-[11px] font-medium text-white opacity-0 shadow-lg transition-opacity duration-200 group-hover:opacity-100">
         Chat with us on WhatsApp
       </span>
       <MessageCircleMore size={27} className="text-white drop-shadow-sm" />

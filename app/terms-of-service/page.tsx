@@ -33,29 +33,29 @@ export const metadata = {
 
 export default function TermsOfServicePage() {
   return (
-    <div id="top" className="min-h-screen bg-[#f5f3f1] text-[#171717]">
+    <div id="top" className="min-h-screen bg-[#f2fcf7] text-[#071b49]">
       <Navbar />
 
       <main className="mx-auto max-w-6xl px-4 pb-20 pt-28 sm:px-6 lg:px-8">
         <div className="rounded-[32px] border border-black/5 bg-white shadow-[0_12px_40px_rgba(15,29,53,0.08)]">
-          <header className="border-b border-[#0f1d35]/10 px-5 py-8 sm:px-8 lg:px-12 lg:py-10">
-            <div className="mb-5 inline-flex items-center rounded-full border border-[#45e1b9]/40 bg-[#45e1b9]/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#0f1d35]">
+          <header className="border-b border-[#071b49]/10 px-5 py-8 sm:px-8 lg:px-12 lg:py-10">
+            <div className="mb-5 inline-flex items-center rounded-full border border-[#0ce8b6]/40 bg-[#0ce8b6]/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#071b49]">
               Legal
             </div>
-            <h1 className="text-4xl font-black tracking-[-0.06em] text-[#0f1d35] sm:text-5xl">
+            <h1 className="text-4xl font-black tracking-[-0.06em] text-[#071b49] sm:text-5xl">
               Terms of Service
             </h1>
-            <p className="mt-4 max-w-3xl text-base leading-7 text-[#0f1d35]/70 sm:text-lg">
+            <p className="mt-4 max-w-3xl text-base leading-7 text-[#071b49]/70 sm:text-lg">
               These Terms explain the relationship between Qorvexa Technologies and our clients,
               website visitors, and service users. By engaging with our company or visiting our digital
               services, you agree to the terms described below.
             </p>
 
-            <div className="mt-6 flex flex-col gap-2 text-sm text-[#0f1d35]/70 sm:flex-row sm:flex-wrap">
-              <span className="rounded-full border border-black/5 bg-[#f5f3f1] px-3 py-1.5">
+            <div className="mt-6 flex flex-col gap-2 text-sm text-[#071b49]/70 sm:flex-row sm:flex-wrap">
+              <span className="rounded-full border border-black/5 bg-[#f2fcf7] px-3 py-1.5">
                 Effective Date: October 10, 2026
               </span>
-              <span className="rounded-full border border-black/5 bg-[#f5f3f1] px-3 py-1.5">
+              <span className="rounded-full border border-black/5 bg-[#f2fcf7] px-3 py-1.5">
                 Last Updated: October 10, 2026
               </span>
             </div>
@@ -63,8 +63,8 @@ export default function TermsOfServicePage() {
 
           <div className="grid gap-10 px-5 py-8 sm:px-8 lg:grid-cols-[260px_minmax(0,1fr)] lg:px-12 lg:py-10">
             <aside className="lg:sticky lg:top-24 lg:self-start">
-              <div className="rounded-2xl border border-black/5 bg-[#f5f3f1] p-5">
-                <p className="mb-4 text-xs font-bold uppercase tracking-[0.16em] text-[#0f1d35]/60">
+              <div className="rounded-2xl border border-black/5 bg-[#f2fcf7] p-5">
+                <p className="mb-4 text-xs font-bold uppercase tracking-[0.16em] text-[#071b49]/60">
                   Table of Contents
                 </p>
                 <nav aria-label="Terms table of contents" className="space-y-2">
@@ -72,7 +72,7 @@ export default function TermsOfServicePage() {
                     <a
                       key={section.id}
                       href={`#${section.id}`}
-                      className="block rounded-xl px-3 py-2 text-sm font-medium text-[#0f1d35]/75 transition-colors duration-200 hover:bg-[#45e1b9]/10 hover:text-[#0f1d35]"
+                      className="block rounded-xl px-3 py-2 text-sm font-medium text-[#071b49]/75 transition-colors duration-200 hover:bg-[#0ce8b6]/10 hover:text-[#071b49]"
                     >
                       {section.label}
                     </a>
@@ -81,9 +81,9 @@ export default function TermsOfServicePage() {
               </div>
             </aside>
 
-            <article className="prose prose-neutral max-w-none text-[15px] leading-8 text-[#171717] prose-headings:scroll-mt-24">
+            <article className="prose prose-neutral max-w-none text-[15px] leading-8 text-[#071b49] prose-headings:scroll-mt-24">
               <section id="introduction" className="scroll-mt-24 pb-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">1. Introduction and Acceptance of Terms</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">1. Introduction and Acceptance of Terms</h2>
                 <p>
                   Welcome to Qorvexa Technologies. These Terms of Service (“Terms”) govern your access to and
                   use of our website, digital services, software solutions, and related offerings. By visiting our
@@ -103,7 +103,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="about" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">2. About Qorvexa Technologies</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">2. About Qorvexa Technologies</h2>
                 <p>
                   Qorvexa Technologies provides digital and technology services, including but not limited to:
                 </p>
@@ -130,7 +130,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="services" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">3. Services We Provide</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">3. Services We Provide</h2>
                 <p>
                   Before work begins, we will communicate the proposed scope, estimated timeline, pricing,
                   deliverables, and payment schedule.
@@ -151,7 +151,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="engagement" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">4. Project Proposals and Engagement</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">4. Project Proposals and Engagement</h2>
                 <p>
                   All project fees, recurring charges, payment milestones, and billing arrangements will be communicated
                   to the client before the relevant work begins.
@@ -185,7 +185,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="payments" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">5. Pricing, Payments, and Additional Costs</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">5. Pricing, Payments, and Additional Costs</h2>
                 <p>
                   To help ensure successful project delivery, clients agree to:
                 </p>
@@ -206,7 +206,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="responsibilities" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">6. Client Responsibilities</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">6. Client Responsibilities</h2>
                 <p>
                   We will make reasonable professional efforts to develop and deliver websites and software according to
                   the approved scope.
@@ -226,7 +226,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="delivery" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">7. Website Development and Delivery</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">7. Website Development and Delivery</h2>
                 <p>
                   Our AI and automation services may use third-party models, APIs, platforms, and automated decision-making
                   technologies.
@@ -250,7 +250,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="ai" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">8. Artificial Intelligence and Automation Disclaimer</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">8. Artificial Intelligence and Automation Disclaimer</h2>
                 <p>
                   Our services may depend on third-party providers, including hosting companies, cloud platforms, payment
                   processors, messaging services, AI providers, domain registrars, and external APIs.
@@ -270,8 +270,8 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="third-party" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">9. Third-Party Services and Integrations</h2>
-                <h3 className="mb-3 text-xl font-semibold text-[#0f1d35]">9.1 Qorvexa Technologies’ Property</h3>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">9. Third-Party Services and Integrations</h2>
+                <h3 className="mb-3 text-xl font-semibold text-[#071b49]">9.1 Qorvexa Technologies’ Property</h3>
                 <p>
                   Our website content, branding, logos, original marketing materials, internal tools, reusable frameworks,
                   templates, methodologies, and pre-existing software remain the property of Qorvexa Technologies or their
@@ -282,7 +282,7 @@ export default function TermsOfServicePage() {
                   authorization.
                 </p>
 
-                <h3 className="mb-3 mt-6 text-xl font-semibold text-[#0f1d35]">9.2 Client Materials</h3>
+                <h3 className="mb-3 mt-6 text-xl font-semibold text-[#071b49]">9.2 Client Materials</h3>
                 <p>
                   Clients retain ownership of the content, trademarks, business information, and other materials they provide
                   to us.
@@ -292,7 +292,7 @@ export default function TermsOfServicePage() {
                   services.
                 </p>
 
-                <h3 className="mb-3 mt-6 text-xl font-semibold text-[#0f1d35]">9.3 Project Deliverables</h3>
+                <h3 className="mb-3 mt-6 text-xl font-semibold text-[#071b49]">9.3 Project Deliverables</h3>
                 <p>
                   Ownership and licensing rights for custom websites, applications, code, designs, workflows, and other
                   deliverables will be determined by the applicable written agreement.
@@ -309,7 +309,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="ip" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">10. Intellectual Property Rights</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">10. Intellectual Property Rights</h2>
                 <p>
                   We recognize that clients may share confidential business information, technical details, customer
                   information, and other sensitive materials during an engagement.
@@ -333,7 +333,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="confidentiality" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">11. Confidentiality and Data Protection</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">11. Confidentiality and Data Protection</h2>
                 <p>
                   We take reasonable technical and organizational measures appropriate to the agreed services to help
                   protect the systems we develop or manage.
@@ -357,7 +357,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="security" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">12. Security and Maintenance</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">12. Security and Maintenance</h2>
                 <p>
                   The support period, number of revisions, response expectations, maintenance coverage, and ongoing service
                   commitments will be specified in the relevant proposal or service agreement.
@@ -377,7 +377,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="support" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">13. Support, Revisions, and Ongoing Services</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">13. Support, Revisions, and Ongoing Services</h2>
                 <p>
                   Clients and website visitors must not use our website or services to:
                 </p>
@@ -397,7 +397,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="acceptable-use" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">14. Acceptable Use</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">14. Acceptable Use</h2>
                 <p>
                   We will use reasonable professional care in providing the services described in an approved proposal.
                 </p>
@@ -416,7 +416,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="warranties" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">15. Warranties and Service Availability</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">15. Warranties and Service Availability</h2>
                 <p>
                   To the maximum extent permitted by applicable law, Qorvexa Technologies will not be liable for indirect
                   or consequential losses, loss of anticipated profits, loss of business opportunities, or loss of data
@@ -439,7 +439,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="liability" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">16. Limitation of Liability</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">16. Limitation of Liability</h2>
                 <p>
                   To the extent permitted by applicable law, clients are responsible for claims and losses arising from
                   materials they provide without the necessary rights, unlawful use of delivered systems, or their material
@@ -452,7 +452,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="indemnification" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">17. Indemnification</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">17. Indemnification</h2>
                 <p>
                   Either party may terminate an ongoing engagement in accordance with the cancellation provisions in the
                   applicable written agreement.
@@ -477,7 +477,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="termination" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">18. Termination and Suspension</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">18. Termination and Suspension</h2>
                 <p>
                   We may update these Terms from time to time to reflect changes in our services, business practices, or
                   legal requirements.
@@ -496,7 +496,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="changes" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">19. Changes to These Terms</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">19. Changes to These Terms</h2>
                 <p>
                   The governing law and jurisdiction for a particular engagement should be specified in the applicable
                   written agreement.
@@ -516,14 +516,14 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="governing-law" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">20. Governing Law and Disputes</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">20. Governing Law and Disputes</h2>
                 <p>
                   For questions about these Terms, our services, or a project engagement, please contact Qorvexa
                   Technologies through our official website:
                 </p>
                 <ul className="mt-4 list-disc space-y-2 pl-6">
                   <li>
-                    Website: <a href="https://www.qorvexatechnologie.tech/" className="text-[#0f1d35] underline underline-offset-4 hover:text-[#45e1b9]">https://www.qorvexatechnologie.tech/</a>
+                    Website: <a href="https://www.qorvexatechnologie.tech/" className="text-[#071b49] underline underline-offset-4 hover:text-[#0ce8b6]">https://www.qorvexatechnologie.tech/</a>
                   </li>
                   <li>Founder: Danish Naeem</li>
                   <li>Business email: [Insert your official business email]</li>
@@ -532,7 +532,7 @@ export default function TermsOfServicePage() {
               </section>
 
               <section id="contact" className="scroll-mt-24 border-t border-black/5 py-8">
-                <h2 className="mb-4 text-2xl font-bold text-[#0f1d35]">21. Contact Information</h2>
+                <h2 className="mb-4 text-2xl font-bold text-[#071b49]">21. Contact Information</h2>
                 <p>
                   These Terms of Service are intended to explain our general service policies and establish a clear
                   starting point for client relationships. They are not a substitute for legal advice. We recommend
@@ -542,9 +542,9 @@ export default function TermsOfServicePage() {
                 </p>
               </section>
 
-              <div className="mt-10 flex items-center justify-between border-t border-black/5 pt-6 text-sm text-[#0f1d35]/70">
+              <div className="mt-10 flex items-center justify-between border-t border-black/5 pt-6 text-sm text-[#071b49]/70">
                 <span>Qorvexa Technologies</span>
-                <a href="#top" className="inline-flex items-center gap-2 font-semibold text-[#0f1d35] transition-colors hover:text-[#45e1b9]">
+                <a href="#top" className="inline-flex items-center gap-2 font-semibold text-[#071b49] transition-colors hover:text-[#0ce8b6]">
                   Back to top
                   <span aria-hidden="true">↑</span>
                 </a>
